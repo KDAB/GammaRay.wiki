@@ -1,6 +1,8 @@
-# Linux
+# Known Issues
 
-## Preloading fails with -Bsymbolic-function
+## Linux
+
+### Preloading fails with -Bsymbolic-function
 
 If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, references to global functions are bind to the shared object internally. The definition of the function is now fixed and cant be overwritten by preloading.
 
@@ -13,22 +15,22 @@ Affected distros (you may insert others here):
 If you are affected by this, try the gdb or style injectors instead, using the "-i" command line option.
 
 
-# Mac
+## Mac
 
-## Undefined behavior when using app bundles containing Qt
+### Undefined behavior when using app bundles containing Qt
 
 When attaching GammaRay to an app bundle that contains its own Qt version, GammaRay may additionally load the Qt libraries it has been linked against. This will cause undefined behavior even if these are exactly the same Qt versions as static variables are overwritten in the process.
 
 So far, the only workaround is adding GammaRay to the same app bundle.
 
 
-## GammaRay fails when build for 32bit
+### GammaRay fails when build for 32bit
 
 GammaRay fails to work when build for 32bit systems on Mac. No workaround is currently known.
 
 
-# Windows
+## Windows
 
-## Mingw not supported
+### Mingw not supported
 
 There is no Mingw support in GammaRay yet.
