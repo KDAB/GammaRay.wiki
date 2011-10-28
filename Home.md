@@ -24,4 +24,4 @@ That's not the end though, GammaRay is designed to be extendable for additional 
 
 
 * [Website](http://www.kdab.com/gammaray)
-* [Known Issues](https://github.com/KDAB/GammaRay/wiki/KnownIssues)
+* [Known Issues](https://github.com/KDAB/GammaRay/wiki/Known-Issues)
