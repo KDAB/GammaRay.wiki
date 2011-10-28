@@ -6,6 +6,8 @@ GammaRay augments your conventional debugger by providing domain-specific debugg
 
 GammaRay should not be missing in any Qt developer's toolbox. GammaRay is available both stand-alone and integrated in QtCreator and allows both inspection of Qt applications right from the start as well as attaching to a running Qt application later on.
 
+
+
 There are a several other QObject introspection tools available, and of course the usual browsing of object properties, signals, slots and connections is also available in GammaRay, just like in-line displaying of widget boundaries and layouts. However, it real strength comes into play when looking at some of the more complex frameworks provided by Qt.
 
 When working with QGraphicsView (either directly or via Qt Quick), you'll quickly value having a way to browse the scene graph and the various properties of the individual elements in there. GammaRay assists you in debugging transformation and layouting issues by giving you a second view on the scene graph, that allows free navigation and displays item boundaries, coordinate systems and transformation origins. Most properties can not just be inspected but also modified directly, so you can try out your improvements before even changing a single line of code.
@@ -19,3 +21,7 @@ It's a little known fact that Qt comes with a number of powerful debugging tools
 While less complex than a QWebPage, a QTextDocument is still complex enough to warrant dedicated tools for analyzing it's internal tree structure of frames, blocks and fragments down to individual characters. For each document element, GammaRay also allows you to inspect the corresponding format settings.
 
 That's not the end though, GammaRay is designed to be extendable for additional domain-specific debugging aids, be it another framework provided by Qt, a component from another vendor or your own classes.
+
+
+* [Website](http://www.kdab.com/gammaray)
+* [Known Issues](https://github.com/KDAB/GammaRay/wiki/KnownIssues)
