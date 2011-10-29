@@ -31,6 +31,10 @@ GammaRay fails to work when build for 32bit systems on Mac. No workaround is cur
 
 ## Windows
 
+### Attaching not always working
+
+GammaRay fails to attach to some applications. We are investigating in this issue. Please try the startup method, with passing the application to GammaRay in command line.
+
 ### Mingw not supported
 
 There is no Mingw support in GammaRay yet.
