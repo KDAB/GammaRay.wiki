@@ -1,5 +1,13 @@
 # Known Issues
 
+## All Platforms
+
+### Injection does not work with static linking
+
+The way GammaRay injects itself into the analyzed application requires dynamic linking to Qt at the moment. Neither statically linked applications nor a statically linked GammaRay will work.
+
+The solution would be "static injection", similar to what QtCreator does with the QML debugger, statically linking GammaRay in to the application. This has not been implemented yet.
+
 ## Linux
 
 ### Preloading fails with -Bsymbolic-function
