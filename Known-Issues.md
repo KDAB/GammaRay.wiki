@@ -43,6 +43,8 @@ GammaRay fails to work when build for 32bit systems on Mac. No workaround is cur
 
 GammaRay fails to attach to some applications. We are investigating in this issue. Please try the startup method, with passing the application to GammaRay in command line.
 
+Fixed in revision 597eaa5103f28163692daf862f410635171b95c3, confirmation pending.
+
 ### Mingw not supported
 
 There is no Mingw support in GammaRay yet.
@@ -50,3 +52,5 @@ There is no Mingw support in GammaRay yet.
 ### MSVC 64bit release mode not supported by DLL injector
 
 Release builds with MSVC on 64bit Windows will fail to attach or start with the DLL injector (not implemented/tested yet). The style injector should work though (start with "-i style" command line option).
+
+Apparently also fixed in revision 597eaa5103f28163692daf862f410635171b95c3, confirmation pending.
