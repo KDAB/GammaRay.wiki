@@ -12,13 +12,13 @@ The solution would be "static injection", similar to what QtCreator does with th
 
 ### Preloading fails with -Bsymbolic-function
 
-If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, references to global functions are bind to the shared object internally. The definition of the function is now fixed and cant be overwritten by preloading.
+If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, references to global functions are bind to the shared object internally. The definition of the function is now fixed and cant be overwritten by preloading. Note that this is different from using -reduce-relocations from Qt's configure command, this will add exceptions for the preloading hooks we (and also e.g. Squish) need.
 
-Be sure that your distro provided packages or your self-compiled packages are not linked with this flag (check with `echo $LDFLAGS` before compiling). For more info see: "man ld; search for "-Bsymbolic-function".
+Be sure that your distro provided packages or your self-compiled packages are not linked with this flag (check with `echo $LDFLAGS` before compiling) without including the exception from src/corelib/QtCore.dynlis. For more info see: "man ld; search for "-Bsymbolic-function".
 
 Affected distros (you may insert others here):
 
-* Ubuntu 10.10, 11.04
+* Ubuntu 10.10, 11.04 (https://bugs.launchpad.net/ubuntu/+source/qt4-x11/+bug/906014)
 
 If you are affected by this, try the gdb or style injectors instead, using the "-i" command line option.
 
