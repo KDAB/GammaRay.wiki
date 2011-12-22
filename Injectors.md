@@ -6,7 +6,7 @@ This is an overview of the injection methods supported by GammaRay and their lim
 
 * Architecture: any (tested: x86)
 * Operating System: Linux
-* Limitations: Qt must not be built with -Bsymbolic-functions
+* Limitations: Broken on some Ubuntu systems due to them building Qt the wrong way, see [Known Issues](https://github.com/KDAB/GammaRay/wiki/Known-Issues).
 * Coverage: all QObjects, all connections
 * Injection time: startup
 * Performance: no impact
