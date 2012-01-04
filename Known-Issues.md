@@ -14,7 +14,7 @@ The solution would be "static injection", similar to what QtCreator does with th
 
 If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, references to global functions are bind to the shared object internally. The definition of the function is now fixed and cant be overwritten by preloading. Note that this is different from using -reduce-relocations from Qt's configure command, this will add exceptions for the preloading hooks we (and also e.g. Squish) need.
 
-Be sure that your distro provided packages or your self-compiled packages are not linked with this flag (check with `echo $LDFLAGS` before compiling) without including the exception from src/corelib/QtCore.dynlis. For more info see: "man ld; search for "-Bsymbolic-function".
+Be sure that your distro provided packages or your self-compiled packages are not linked with this flag (check with `echo $LDFLAGS` before compiling) without including the exception from src/corelib/QtCore.dynlist. For more info see: "man ld; search for "-Bsymbolic-function".
 
 Affected distros (you may insert others here):
 
@@ -22,6 +22,13 @@ Affected distros (you may insert others here):
 
 If you are affected by this, try the gdb or style injectors instead, using the "-i" command line option.
 
+### Preloading fails with -reduce-relocations and the gold linker
+
+Similar issue as the one above, but here also the -reduce-relocations flag of Qt's configure is affected. The gold linker does not support adding exceptions to the -Bsymbolic-functions option yet, so the hooks we need in QtCore wont work.
+
+Note that -reduce-relocations is enabled by default in Qt5.
+
+Workarounds are either not using -reduce-relocations in combination with gold when compiling Qt or using a differerent GammaRay injection method. Both the gdb and style injectors still work in this case.
 
 ## Mac
 
