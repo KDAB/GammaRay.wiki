@@ -16,15 +16,15 @@ If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, 
 
 Be sure that your distro provided packages or your self-compiled packages are not linked with this flag (check with `echo $LDFLAGS` before compiling) without including the exception from src/corelib/QtCore.dynlist. For more info see: "man ld; search for "-Bsymbolic-function".
 
-Affected distros (you may insert others here):
+Affected distros:
 
-* Ubuntu 10.10, 11.04 (https://bugs.launchpad.net/ubuntu/+source/qt4-x11/+bug/906014)
+* Ubuntu 10.10, 11.04 (Bug report: https://bugs.launchpad.net/ubuntu/+source/qt4-x11/+bug/906014)
 
 If you are affected by this, try the gdb or style injectors instead, using the "-i" command line option.
 
 ### Preloading fails with -reduce-relocations and the gold linker
 
-Similar issue as the one above, but here also the -reduce-relocations flag of Qt's configure is affected. The gold linker does not support adding exceptions to the -Bsymbolic-functions option yet, so the hooks we need in QtCore wont work.
+Similar issue as the one above, but here also the -reduce-relocations flag of Qt's configure is affected. The gold linker does not seem to support adding exceptions to the -Bsymbolic-functions option yet, so the hooks we need in QtCore wont work. (Issue is tracked here: http://sourceware.org/bugzilla/show_bug.cgi?id=13577)
 
 Note that -reduce-relocations is enabled by default in Qt5.
 
