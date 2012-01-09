@@ -36,7 +36,7 @@ This is an overview of the injection methods supported by GammaRay and their lim
 
 * Architecture: x86
 * Operating System: Windows
-* Limitations: MSVC only, 64bit only with debug builds
+* Limitations: MSVC only in GammaRay 1.0, MingW support added in GammaRay 1.1
 * Coverage: all QObjects created after injection (previously created objects are recovered if attached to new objects, widgets or when receiving events), all connections created after injection
 * Injection time: startup, runtime
 * Performance: no impact
