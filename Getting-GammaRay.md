@@ -14,7 +14,8 @@ Easist way to get the source is cloning the Git repository:
 
 A ZIP download is also available:
 
-* <https://github.com/KDAB/GammaRay/zipball/master>
+* Stable Releases: <https://github.com/KDAB/GammaRay/tags>
+* Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
 
 Once you have the source code, follow the build instructions in Install.txt.
 
