@@ -11,7 +11,7 @@ This will launch the application with GammaRay attached to it right from the sta
 
 ### With a graphical user interface
 
-There is currently no GUI for this (unlike for attaching).
+Starting from GammaRay 1.1, launching applications is also available in the graphical user interface. Launch GammaRay without command line arguments (or use the menu shortcut if you have one), select the "Launch" tab. There you can select the executable to launch as well as optional command line arguements to pass to it.
 
 
 
@@ -26,5 +26,5 @@ This will attach GammaRay to the application running with process id "\<pid\>". 
 
 ### With a graphical user interface
 
-Launch GammaRay without command line arguments (or use the menu shortcut if you have one) to bring up the GammaRay UI. It will show you a list of processes GammaRay can attach to, ie. those with the same build settings and Qt version as your GammaRay instance.
+Launch GammaRay without command line arguments (or use the menu shortcut if you have one) to bring up the GammaRay UI. It will show you a list of processes GammaRay can attach to, ie. those with the same build settings and Qt version as your GammaRay instance. From GammaRay 1.1 onward you'll find the process list on the "Attach" tab.
 
