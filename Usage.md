@@ -4,7 +4,7 @@
 
 ### On the command line
 
-Launching an application with GammaRay on the command line is similar to valgrind: "gammaray <gammaray-args> <app> <app-args>".
+Launching an application with GammaRay on the command line is similar to valgrind: "gammaray \<gammaray-args\> \<app\> \<app-args\>".
 
 This will launch the application with GammaRay attached to it right from the start. The GammaRay arguments allows you to select a different injection method. Check [this list](https://github.com/KDAB/GammaRay/wiki/Injectors) for which one is best for your use case (the default is usually ok on most platforms).
 
@@ -19,9 +19,9 @@ There is currently no GUI for this (unlike for attaching).
 
 ### On the command line
 
-Attaching to a running application on the command line is similar to gdb: "gammaray <gammaray-args> --pid <pid>".
+Attaching to a running application on the command line is similar to gdb: "gammaray \<gammaray-args\> --pid \<pid\>".
 
-This will attach GammaRay to the application running with process id "<pid>". Keep in mind that this process has to be a Qt application with matching build settings and Qt version for GammaRay to work. You can also choose different injection methods here, but currently there exists only one that can do runtime attaching on each platform, so this is mainly interesting for GammaRay developers.
+This will attach GammaRay to the application running with process id "\<pid\>". Keep in mind that this process has to be a Qt application with matching build settings and Qt version for GammaRay to work. You can also choose different injection methods here, but currently there exists only one that can do runtime attaching on each platform, so this is mainly interesting for GammaRay developers.
 
 
 ### With a graphical user interface
