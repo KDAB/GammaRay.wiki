@@ -26,9 +26,9 @@ If you are affected by this, try the gdb or style injectors instead, using the "
 
 Similar issue as the one above, but here also the -reduce-relocations flag of Qt's configure is affected. The gold linker does not seem to support adding exceptions to the -Bsymbolic-functions option yet, so the hooks we need in QtCore wont work. (Issue is tracked here: http://sourceware.org/bugzilla/show_bug.cgi?id=13577)
 
-Note that -no-reduce-relocations is enabled by default in Qt5.
+Note that -reduce-relocations is enabled by default in Qt5.
 
-Workarounds are either not using -reduce-relocations in combination with gold when compiling Qt or using a differerent GammaRay injection method. Both the gdb and style injectors still work in this case.
+Workarounds are either not using -no-reduce-relocations in combination with gold when compiling Qt or using a differerent GammaRay injection method. Both the gdb and style injectors still work in this case.
 
 ## Mac
 
