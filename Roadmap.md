@@ -53,7 +53,7 @@ First public release, at Qt Dev Days 2011 in Munich.
 
 ## Feature Plan
 
-Planed features that are not allocated to a release yet.
+Planned features that are not allocated to a release yet.
 
 ### Injectors
 
