@@ -1,0 +1,12 @@
+# Talks and Publications covering GammaRay
+
+## Talks
+
+### Future Talks
+
+* Volker Krause, "Domain Specific Debugging Tools", Akademy 2012, Tallinn, Estonia
+
+### Past Talks
+
+* Volker Krause, Romain Pokrzywka, "The last mile - Effective Debugging and Profiling for Qt and Qt Quick", Qt Developer Days 2011, San Francisco, US, [slides](http://www.kdab.com/~volker/devdays/2011/CreatingPerformantQtQuickApplications.pdf)
+* Volker Krause, "The last mile - Effective Debugging and Profiling for Qt and Qt Quick", Qt Developer Days 2011, Munich, Germany, [slides](http://www.kdab.com/~volker/devdays/2011/CreatingPerformantQtQuickApplications.pdf), [video](http://qt-project.org/videos/watch/creating-performant-qt-quick-apps)
