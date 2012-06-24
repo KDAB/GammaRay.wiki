@@ -2,6 +2,10 @@
 
 ## Release Plan
 
+### GammaRay 1.3 - TBD
+
+* new KJob tracker plug-in
+
 ### GammaRay 1.2 - July 2012 (Planned)
 
 * new QStyle inspector
