@@ -6,7 +6,7 @@
 
 * new KJob tracker plug-in
 
-### GammaRay 1.2 - July 2012 (Planned)
+### GammaRay 1.2 - July 2012
 
 * new QStyle inspector
 * new QAction inspector with shortcut conflict finder
