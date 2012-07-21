@@ -8,6 +8,14 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 
 ## Building From Source
 
+### Requirements for compiling and using it:
+
+* Qt, only tested with 4.7, 4.6 should work too, 4.5 and earlier most likely not
+* Boost, any version should do
+* CMake
+
+### Building
+
 Easist way to get the source is cloning the Git repository:
 
     git clone git://github.com/KDAB/GammaRay.git
