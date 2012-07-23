@@ -5,6 +5,7 @@
 ### GammaRay 1.3 - TBD
 
 * new KJob tracker plug-in
+* new meta object browser
 
 ### GammaRay 1.2 - July 2012
 
