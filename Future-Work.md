@@ -35,18 +35,11 @@ Planned features that are not allocated to a release yet.
 
 ### Tools
 
-#### Monitoring
-
-* Monitor signal emission (similar to qdbusviewer)
-
 #### Model/View
 
 * Runtime attachable model test
 * Show selection models properly
 * Integration of Steve's proxy model tests and model test recorder
-* Integration of Steve's model development tool "Catwalk" (catwalk: something for looking at cute models)
-* Part of catwalk: Proxy hierarchy viewer
-a WebInspector/Firebug like QSS debugger
 
 #### Style Inspector
 
@@ -58,6 +51,7 @@ a WebInspector/Firebug like QSS debugger
 #### Widgets
 
 * Model shows object rather than layout hierarchy
+* a WebInspector/Firebug like QSS debugger
 
 #### Object Visualization
 
