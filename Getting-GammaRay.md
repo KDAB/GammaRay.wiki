@@ -14,7 +14,13 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
    * Supported: 4.7, 4.8
    * Untested but might work: 4.6 (older ones wont work for sure)
    * Experimental: recent Qt 5 master
+   * Having a developer build of Qt (with private headers available) will enable more features
 * CMake 2.8
+
+The following libraries enable extra features when found on your system at compile time:
+* librt (Linux only), enables the timer profiler
+* GraphViz, enables the QStateMachine debugger
+* VTK, enables object hierarchy visualization
 
 ### Building
 
