@@ -7,7 +7,15 @@
 * new KJob tracker plug-in
 * new meta object browser
 
-### GammaRay 1.2 - July 2012
+### GammaRay 1.2.1 - August 2012
+
+* fixed QtQuick 2 object hierarchy (Qt 5 only)
+* fix crash in timer profiler when building without RTTI
+* build fixes for various GraphViz versions
+* fix build if QtScript[Tools] is not available (Qt 5 only)
+* fix missing widget icons
+
+### GammaRay 1.2.0 - July 2012
 
 * new QStyle inspector
 * new QAction inspector with shortcut conflict finder
