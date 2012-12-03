@@ -30,6 +30,21 @@ Note that -reduce-relocations is enabled by default in Qt5.
 
 Workarounds are either not using -no-reduce-relocations in combination with gold when compiling Qt or using a differerent GammaRay injection method. Both the gdb and style injectors still work in this case.
 
+### GDB fails to attach to running process
+
+First, note that you do not need to run gammaray as root to attach to user-space processes.
+
+Ubuntu (and probably other distros) have a kernel security feature that disallows attaching to other processes. The message you'll get when trying to do so looks like this:
+
+    Could not attach to process.
+    If your uid matches the uid of the target process, check the setting of /proc/sys/kernel/yama/ptrace_scope, or try again as the root user.
+    For more details, see /etc/sysctl.d/10-ptrace.conf
+    ptrace: Operation not permitted.
+
+Useful resources for this issue:
+* http://askubuntu.com/questions/41629/after-upgrade-gdb-wont-attach-to-process
+* https://wiki.ubuntu.com/SecurityTeam/Roadmap/KernelHardening#ptrace_Protection
+
 ## Mac
 
 ### Undefined behavior when using app bundles containing Qt
