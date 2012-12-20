@@ -1,4 +1,4 @@
-This pages is used to track the status of support for Qt5 throughout GammaRay. This includes both bugs as well as missing support for new features added in Qt5.
+This page is used to track the status of support for Qt5 throughout GammaRay. This includes both bugs as well as missing support for new features added in Qt5. Please feel free to add anything you notice to this list.
 
 ## Core
 ok
@@ -11,7 +11,7 @@ ok
 * wrong layout margins
 
 ### Connections
-* disable atm, callback gone in Qt5
+* disabled, callback gone in Qt5
 
 ### Fonts
 ok
