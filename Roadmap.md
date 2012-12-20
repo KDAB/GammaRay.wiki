@@ -6,6 +6,7 @@
 
 * new KJob tracker plug-in
 * new meta object browser
+* [Qt 5 support](https://github.com/KDAB/GammaRay/wiki/Qt5-Support-Status)
 
 ### GammaRay 1.2.1 - August 2012
 
