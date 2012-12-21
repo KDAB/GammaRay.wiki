@@ -1,14 +1,18 @@
 This page is used to track the status of support for Qt5 throughout GammaRay. This includes both bugs as well as missing support for new features added in Qt5. Please feel free to add anything you notice to this list.
 
 ## Core
-ok
+* Style injector not found [FIXED]
+* Style injector not working [FIXED]
+* Using the system style in the main window if the host application uses a custom style does not seem to work
+
 ## Launcher
 * Qt5 detection in Windows/Mac process list missing
 
 ## Tools
+
 ### Action Inspector
-* creates one object that is visible in object tree
-* wrong layout margins
+* creates one object that is visible in object tree [FIXED]
+* wrong layout margins [FIXED]
 
 ### Connections
 * disabled, callback gone in Qt5
@@ -20,7 +24,7 @@ ok
 not yet tested
 
 ### Locales
-* creates on object that is visible in object tree
+* creates an object that is visible in object tree
 
 ### Messages
 not yet tested
@@ -29,7 +33,8 @@ not yet tested
 * shows some internal GammaRay types
 
 ### Meta Types
-fixed and extended to support new Qt5 features
+* shows no types at all [FIXED]
+* show type flags and sizes (new in Qt5) [DONE]
 
 ### Models
 seems fine
@@ -49,7 +54,7 @@ seems fine
 not yet tested
 
 ### Style
-seems fine
+display works, editing not tested yet
 
 ### Text Codecs
 seems fine
@@ -61,5 +66,6 @@ seems fine
 * processing time not available (hooks gone?)
 
 ### Widgets
+* SVG and designer export actions not working [FIXED]
 * QDesktopScreenWidget might need similar special-casing as QDesktopWidget for the layout overlay
 * Layout overlay visible in object tree
