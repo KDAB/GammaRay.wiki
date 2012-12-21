@@ -23,6 +23,7 @@ ok
 ### Graphics Scene
 * property editor is not showing QGraphicsItem* values [FIXED]
 * property editor is not showing null QObject* values [FIXED]
+* shape/bounding box and coordinate system overlay is not drawn with a cosmetic 1px pen anymore, but pen size scales now
 
 ### KJobs
 * not built at the moment, buildsystem needs porting to KF5
