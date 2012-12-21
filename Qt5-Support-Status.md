@@ -21,7 +21,8 @@ This page is used to track the status of support for Qt5 throughout GammaRay. Th
 ok
 
 ### Graphics Scene
-not yet tested
+* property editor is not showing QGraphicsItem* values [FIXED]
+* property editor is not showing null QObject* values [FIXED]
 
 ### KJobs
 * not built at the moment, buildsystem needs porting to KF5
