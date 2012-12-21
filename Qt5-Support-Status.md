@@ -23,6 +23,9 @@ ok
 ### Graphics Scene
 not yet tested
 
+### KJobs
+* not built at the moment, buildsystem needs porting to KF5
+
 ### Locales
 * creates an object that is visible in object tree
 
@@ -44,8 +47,14 @@ seems fine
 
 property editor not yet tested in detail
 
+### Object Visualization
+* not built due to lack of a Qt5 port of VTK
+
 ### Resources
 works
+
+### Script Engines
+not tested yet
 
 ### Selection Models
 seems fine
@@ -64,6 +73,9 @@ seems fine
 
 ### Timers
 * processing time not available (hooks gone?)
+
+### Web Inspector
+not tested yet
 
 ### Widgets
 * SVG and designer export actions not working [FIXED]
