@@ -4,6 +4,7 @@ This page is used to track the status of support for Qt5 throughout GammaRay. Th
 * Style injector not found [FIXED]
 * Style injector not working [FIXED]
 * Using the system style in the main window if the host application uses a custom style does not seem to work
+* Injecting into a QGuiApplication causes an endless loop [FIXED]
 
 ## Launcher
 * Qt5 detection in Windows/Mac process list missing
