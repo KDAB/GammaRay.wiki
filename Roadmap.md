@@ -8,6 +8,15 @@
 * new meta object browser
 * [Qt 5 support](https://github.com/KDAB/GammaRay/wiki/Qt5-Support-Status)
 
+### GammaRay 1.2.2 - December 2012
+
+* fix crash in overlay widget
+* fix build without GraphViz
+* fix linking with VTK 5.10
+* fix build on older Gentoo systems
+* fix build with MSVC 2008
+* fix compilation on GNU Hurd
+
 ### GammaRay 1.2.1 - August 2012
 
 * fixed QtQuick 2 object hierarchy (Qt 5 only)
