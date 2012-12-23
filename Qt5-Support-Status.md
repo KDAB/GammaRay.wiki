@@ -87,8 +87,9 @@ not tested yet
 
 ### Widgets
 * SVG and designer export actions not working [FIXED]
-* QDesktopScreenWidget might need similar special-casing as QDesktopWidget for the layout overlay
+* QDesktopScreenWidget might need similar special-casing as QDesktopWidget for the layout overlay [FIXED]
 * Layout overlay visible in object tree
+* "QPaintDevice::metrics: Device has no metric information" runtime warning
 
 ## Possible New Tools
 
