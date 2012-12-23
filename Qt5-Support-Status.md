@@ -31,7 +31,7 @@ ok
 * not built at the moment, buildsystem needs porting to KF5
 
 ### Locales
-* creates an object that is visible in object tree
+* creates an object that is visible in object tree [FIXED]
 * does not yet support: list separators, quotation, standaloneDayName/standaloneMonthName
 * column resizing is based on header content rather than cell content
 
@@ -46,6 +46,7 @@ not yet tested
 ### Meta Types
 * shows no types at all [FIXED]
 * show type flags and sizes (new in Qt5) [DONE]
+* shows some internal GammaRay types
 
 ### Models
 seems fine
