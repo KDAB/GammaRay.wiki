@@ -5,6 +5,7 @@ This page is used to track the status of support for Qt5 throughout GammaRay. Th
 * Style injector not working [FIXED]
 * Using the system style in the main window if the host application uses a custom style does not seem to work
 * Injecting into a QGuiApplication causes an endless loop [FIXED]
+* About dialogs have no logos anymore
 
 ## Launcher
 * Qt5 detection in Windows/Mac process list missing
@@ -31,12 +32,16 @@ ok
 
 ### Locales
 * creates an object that is visible in object tree
+* does not yet support: list separators, quotation, standaloneDayName/standaloneMonthName
+* column resizing is based on header content rather than cell content
 
 ### Messages
 not yet tested
 
 ### Meta Objects
 * shows some internal GammaRay types
+* actions to connect to signals or invoke slots are enabled but fail
+* signal log view could be hidden
 
 ### Meta Types
 * shows no types at all [FIXED]
@@ -84,3 +89,8 @@ not tested yet
 * SVG and designer export actions not working [FIXED]
 * QDesktopScreenWidget might need similar special-casing as QDesktopWidget for the layout overlay
 * Layout overlay visible in object tree
+
+## Possible New Tools
+
+* QMimeDatabase browser
+* QStandardPaths browser
