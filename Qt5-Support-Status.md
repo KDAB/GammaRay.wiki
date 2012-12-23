@@ -33,7 +33,7 @@ ok
 ### Locales
 * creates an object that is visible in object tree [FIXED]
 * does not yet support: list separators, quotation, standaloneDayName/standaloneMonthName
-* column resizing is based on header content rather than cell content
+* column resizing is based on header content rather than cell content [FIXED]
 
 ### Messages
 not yet tested
