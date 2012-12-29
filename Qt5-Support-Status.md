@@ -40,8 +40,8 @@ not yet tested
 
 ### Meta Objects
 * shows some internal GammaRay types
-* actions to connect to signals or invoke slots are enabled but fail
-* signal log view could be hidden
+* actions to connect to signals or invoke slots are enabled but fail [FIXED]
+* signal log view could be hidden [FIXED]
 
 ### Meta Types
 * shows no types at all [FIXED]
@@ -53,6 +53,7 @@ seems fine
 
 ### Objects
 * inbound/outbound connection tabs disabled, callbacks gone in Qt5
+* invoking slots triggers "QMetaType::registerType: Binary compatibility break -- Type flags for type 'Qt::ConnectionType' [1290] don't match. Previously registered TypeFlags(0x13), now registering TypeFlags(0x113)."
 
 property editor not yet tested in detail
 
