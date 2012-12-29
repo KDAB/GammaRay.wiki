@@ -69,7 +69,7 @@ not tested yet
 seems fine
 
 ### State Machines
-not yet tested
+seems fine
 
 ### Style
 display works, editing not tested yet
@@ -82,6 +82,9 @@ seems fine
 
 ### Timers
 * processing time not available (hooks gone?)
+* max processing time not always set to "N/A"
+* total wakeup count is 0 for repeated singleshot timers (see trafficlight example)
+* columns are too narrow
 
 ### Web Inspector
 not tested yet
