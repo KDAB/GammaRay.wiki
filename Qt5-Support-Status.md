@@ -53,7 +53,7 @@ seems fine
 
 ### Objects
 * inbound/outbound connection tabs disabled, callbacks gone in Qt5
-* invoking slots triggers "QMetaType::registerType: Binary compatibility break -- Type flags for type 'Qt::ConnectionType' [1290] don't match. Previously registered TypeFlags(0x13), now registering TypeFlags(0x113)."
+* invoking slots triggers "QMetaType::registerType: Binary compatibility break -- Type flags for type 'Qt::ConnectionType' [1290] don't match. Previously registered TypeFlags(0x13), now registering TypeFlags(0x113)." [FIXED]
 
 property editor not yet tested in detail
 
