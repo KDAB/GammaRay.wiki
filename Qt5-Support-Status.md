@@ -96,7 +96,7 @@ not tested yet
 * Layout overlay visible in object tree
 * "QPaintDevice::metrics: Device has no metric information" runtime warning
 
-## Possible New Tools
+## New Tools
 
-* QMimeDatabase browser
-* QStandardPaths browser
+* QMimeDatabase browser [DONE]
+* QStandardPaths browser [DONE]
