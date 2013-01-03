@@ -1,6 +1,7 @@
 This page is used to track the status of support for Qt5 throughout GammaRay. This includes both bugs as well as missing support for new features added in Qt5. Please feel free to add anything you notice to this list.
 
 ## Core
+* Object tree hierarchy wrong for QtQuick2 objects [FIXED]
 * Style injector not found [FIXED]
 * Style injector not working [FIXED]
 * Using the system style in the main window if the host application uses a custom style does not seem to work
