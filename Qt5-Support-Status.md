@@ -89,7 +89,7 @@ seems fine
 * columns are too narrow
 
 ### Web Inspector
-not tested yet
+* can't be built (build system issue after QtWebKit/QtWebKitWidgets split)
 
 ### Widgets
 * SVG and designer export actions not working [FIXED]
