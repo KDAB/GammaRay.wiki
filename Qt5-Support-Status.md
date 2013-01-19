@@ -87,9 +87,11 @@ seems fine
 * max processing time not always set to "N/A"
 * total wakeup count is 0 for repeated singleshot timers (see trafficlight example)
 * columns are too narrow
+* triggers an assert in Qt when encountering a QTimer from a different thread
 
 ### Web Inspector
-* can't be built (build system issue after QtWebKit/QtWebKitWidgets split)
+* can't be built (build system issue after QtWebKit/QtWebKitWidgets split) [FIXED]
+* requires switching to a different tool and back before displaying the inspector after selecting a QWebPage instance [FIXED]
 
 ### Widgets
 * SVG and designer export actions not working [FIXED]
