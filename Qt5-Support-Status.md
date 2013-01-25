@@ -92,7 +92,7 @@ seems fine
 ### Web Inspector
 * can't be built (build system issue after QtWebKit/QtWebKitWidgets split) [FIXED]
 * requires switching to a different tool and back before displaying the inspector after selecting a QWebPage instance [FIXED]
-* doesn't compile due to uic bug: https://codereview.qt-project.org/#change,45272
+* doesn't compile due to uic bug: https://codereview.qt-project.org/#change,45272 [FIXED]
 
 ### Widgets
 * SVG and designer export actions not working [FIXED]
