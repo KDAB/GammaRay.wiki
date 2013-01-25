@@ -2,10 +2,10 @@
 
 ## Release Plan
 
-### GammaRay 1.3 - January 2013
+### GammaRay 1.3.0 - January 2013
 
 * new KJob tracker plug-in
-* new meta object browser including object instance statistics
+* new meta object browser
 * [Qt 5 support](https://github.com/KDAB/GammaRay/wiki/Qt5-Support-Status)
 * new QStandardPaths and QMimeTypeDatabase browsers (Qt5 only)
 
