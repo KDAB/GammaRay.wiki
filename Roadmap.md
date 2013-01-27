@@ -2,6 +2,10 @@
 
 ## Release Plan
 
+### GammaRay 2.0.0 - TBD
+
+* Out-of-process UI / Remote Debugging
+
 ### GammaRay 1.3.0 - January 2013
 
 * new KJob tracker plug-in
