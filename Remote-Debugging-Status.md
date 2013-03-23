@@ -17,6 +17,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * add support for SSH remote launch
 
 ## Tools
+* split core and ui parts
+* turn tools with QtWidget dependency into plugins (same for QtGui even?)
 
 ### Action Inspector
 
@@ -28,6 +30,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * font preview needs to be rendered on the server side
 
 ### Graphics Scene
+* needs to be turned into a plugin
 
 ### KJobs
 
@@ -56,6 +59,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### State Machines
 
 ### Style
+* needs to be turned into a plugin
 
 ### Text Codecs
 * core/ui split done
@@ -68,3 +72,4 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Web Inspector
 
 ### Widgets
+* needs to be turned into a plugin
