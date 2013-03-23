@@ -4,7 +4,7 @@
 
 ### GammaRay 2.0.0 - TBD
 
-* Out-of-process UI / Remote Debugging
+* [Out-of-process UI / Remote Debugging](https://github.com/KDAB/GammaRay/wiki/Remote-Debugging-Status)
 
 ### GammaRay 1.3.1 - April/May 2013
 
