@@ -6,6 +6,13 @@
 
 * Out-of-process UI / Remote Debugging
 
+### GammaRay 1.3.1 - April/May 2013
+
+* improvements in the state machine viewer image export
+* compile fixes for some Qt5 configurations
+* fix crash in model cell viewer
+* fix crash in meta object browser caused by deleted dynamic meta objects
+
 ### GammaRay 1.3.0 - January 2013
 
 * new KJob tracker plug-in
