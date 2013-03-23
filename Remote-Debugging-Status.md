@@ -1,10 +1,20 @@
 Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ## Core
+* split the ToolFactory for core/ui so we can also split plugins
+* use ToolModel for the plugin info dialog, so we see the server state rather than the client one
+* remote selection model sometimes "oscillates"
+* add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
+* compress dataChanged() signals in RemoteModel
 
-## Launcher
+## Server
+* automatically pick a different port if the default one is already in use
 
 ## Client
+* properly handle connection errors
+
+## Launcher
+* add support for SSH remote launch
 
 ## Tools
 
@@ -15,6 +25,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * was using a proxy detacher optimization before, still needed considering the remote model (un)monitoring feature?
 
 ### Fonts
+* font preview needs to be rendered on the server side
 
 ### Graphics Scene
 
@@ -47,6 +58,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Style
 
 ### Text Codecs
+* core/ui split done
+* selected codecs model resets on text change, causing annoying flickering when used remotely
 
 ### Text Documents
 
