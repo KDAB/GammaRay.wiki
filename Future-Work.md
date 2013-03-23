@@ -30,7 +30,6 @@ Planned features that are not allocated to a release yet.
     * modeltest issues
     * nested layout margins
     * dangling QStates
-* Split the part that has to run in the process of the analyzed application and the frontend, to allow inspecting non-gui Qt apps as well as remote debugging
 * Allow to overwrite/reset message handler
 
 ### Tools
