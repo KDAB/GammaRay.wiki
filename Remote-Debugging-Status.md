@@ -37,6 +37,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Locales
 
 ### Messages
+* core/ui split done
+* qFatal handler still depends on QtWidgets
 
 ### Meta Objects
 
