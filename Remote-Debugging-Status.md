@@ -41,6 +41,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * qFatal handler still depends on QtWidgets
 
 ### Meta Objects
+* core/ui split done
+* initial tree expansion still assumes immediately populated model
 
 ### Meta Types
 * core/ui split done
