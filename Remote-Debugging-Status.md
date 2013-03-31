@@ -65,6 +65,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Selection Models
 
 ### Standard Paths
+* core/ui split done
 
 ### State Machines
 
