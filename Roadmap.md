@@ -12,6 +12,7 @@
 * compile fixes for some Qt5 configurations
 * fix crash in model cell viewer
 * fix crash in meta object browser caused by deleted dynamic meta objects
+* improve performance of the mime type browser
 
 ### GammaRay 1.3.0 - January 2013
 
