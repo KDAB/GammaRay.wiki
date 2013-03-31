@@ -35,6 +35,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### KJobs
 
 ### Locales
+* core/ui split done
 
 ### Messages
 * core/ui split done
@@ -45,6 +46,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * initial tree expansion still assumes immediately populated model
 
 ### Meta Types
+* core/ui split done
+
+### Mimetypes
 * core/ui split done
 
 ### Models
@@ -60,6 +64,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Selection Models
 
+### Standard Paths
+
 ### State Machines
 
 ### Style
@@ -72,6 +78,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Text Documents
 
 ### Timers
+* core/ui split done
+* periodic view update needs to be moved to the model
 
 ### Web Inspector
 
