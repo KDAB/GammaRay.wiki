@@ -52,6 +52,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split done
 
 ### Models
+* core/ui split done
+* QModelIndex details shown in the client are not the ones from the server
 
 ### Objects
 * core/ui split done
