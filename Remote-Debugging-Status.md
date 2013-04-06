@@ -21,6 +21,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * turn tools with QtWidget dependency into plugins (same for QtGui even?)
 
 ### Action Inspector
+* core/ui split done
+* triggering actions does not yet work remotely
+* Qt patch https://codereview.qt-project.org/#change,53097 needed to properly view the action model remotely
 
 ### Connections
 * core/ui split done
@@ -56,6 +59,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Models
 * core/ui split done
 * QModelIndex details shown in the client are not the ones from the server
+* for viewing content of proxy models that overwrite data() https://codereview.qt-project.org/#change,53097 is needed
 
 ### Objects
 * core/ui split done
