@@ -33,6 +33,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * needs to be turned into a plugin
 
 ### KJobs
+* core/ui split done
+* UI does not depend on KJob and thus could be built even if KJob is not available (e.g. with Qt5)
 
 ### Locales
 * core/ui split done
