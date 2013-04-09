@@ -33,7 +33,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * font preview needs to be rendered on the server side
 
 ### Graphics Scene
-* needs to be turned into a plugin
+* needs to be turned into a plugin [DONE]
 
 ### KJobs
 * core/ui split done
@@ -78,7 +78,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### State Machines
 
 ### Style
-* needs to be turned into a plugin
+* needs to be turned into a plugin [DONE]
 
 ### Text Codecs
 * core/ui split done
