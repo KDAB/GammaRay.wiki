@@ -93,4 +93,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Web Inspector
 
 ### Widgets
-* needs to be turned into a plugin
+* needs to be turned into a plugin [DONE]
+* basic core/ui split done
+* "Save As" actions need to send data to the client, to be written into a file there
+* paint analyzer needs to be split in client and server part
+* widget preview does not yet work remotely
+* initial selection happens too early for anything being present for selection
