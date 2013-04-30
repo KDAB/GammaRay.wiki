@@ -8,6 +8,7 @@
 
 ### GammaRay 1.3.1 - April/May 2013
 
+* fix state machine viewer on Windows
 * improvements in the state machine viewer image export
 * compile fixes for some Qt5 configurations
 * fix crash in model cell viewer
