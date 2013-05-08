@@ -9,7 +9,7 @@ This page is used to track the status of support for Qt5 throughout GammaRay. Th
 * About dialogs have no logos anymore
 
 ## Launcher
-* Qt5 detection in Windows/Mac process list missing
+* Qt5 detection in Windows/Mac process list missing [FIXED for Windows]
 
 ## Tools
 
