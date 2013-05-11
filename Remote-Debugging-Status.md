@@ -23,7 +23,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Action Inspector
 * core/ui split done
 * triggering actions does not yet work remotely
-* Qt patch https://codereview.qt-project.org/#change,53097 needed to properly view the action model remotely
+* Qt patches https://codereview.qt-project.org/#change,53097 / https://codereview.qt-project.org/#change,55367 are needed to properly view the action model remotely (integrated for Qt 5.1.0 and Qt 4.8.5)
 
 ### Connections
 * core/ui split done
@@ -79,6 +79,11 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Style
 * needs to be turned into a plugin [DONE]
+* core/ui split done
+* performance issue: all rendered primitives seem to be transferred initially rather than on demand
+* some states are stuck on "loading..."
+* view properties (height, width, zoom) are not working remotely
+* icons are not properly transferred
 
 ### Text Codecs
 * core/ui split done
