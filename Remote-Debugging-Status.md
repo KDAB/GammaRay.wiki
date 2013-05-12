@@ -34,6 +34,10 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
+* basic core/ui split [DONE]
+* scene preview and overlays don't work remotely
+* initial scene selection fails
+* glitches in the scene model amplified by remoting
 
 ### KJobs
 * core/ui split done
@@ -84,6 +88,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * some states are stuck on "loading..."
 * view properties (height, width, zoom) are not working remotely
 * icons are not properly transferred
+* initial style selection fails
 
 ### Text Codecs
 * core/ui split done
