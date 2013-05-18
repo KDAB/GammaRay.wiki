@@ -71,6 +71,10 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Object Visualization
 
 ### Resources
+* core/ui split [DONE]
+* first column doesn't show content remotely
+* content preview is not yet working remotely (might need on-demand role loading in RemoteModel)
+* tree view and splitter setup fails due to lazy model population
 
 ### Script Engines
 
