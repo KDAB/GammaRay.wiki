@@ -99,6 +99,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * selected codecs model resets on text change, causing annoying flickering when used remotely
 
 ### Text Documents
+* core/ui split [DONE]
+* content preview does not work remotely
+* block bounding boxes are not shown remotely
 
 ### Timers
 * core/ui split done
