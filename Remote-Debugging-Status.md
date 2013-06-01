@@ -79,6 +79,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Script Engines
 
 ### Selection Models
+* core/ui split [DONE]
+* selection content view does not work remotely yet
 
 ### Standard Paths
 * core/ui split done
