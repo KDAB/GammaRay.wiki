@@ -6,6 +6,18 @@
 
 * [Out-of-process UI / Remote Debugging](https://github.com/KDAB/GammaRay/wiki/Remote-Debugging-Status)
 
+### GammaRay 1.3.2 - TBD
+
+* fix compilation with Mac OSX 10.6
+* fix GDB injector on Mac OSX
+* fix launching of bundles on Mac OSX
+* fix crash in selection model inspector
+* add fallback if function overwriting fails in MSVC release builds
+* fix WinDLL injector with Qt5
+* fix Qt version detection in the process list on Windows and Mac OSX
+* fix probe re-injections
+* fix plugin loading on MSVC release builds
+
 ### GammaRay 1.3.1 - April 2013
 
 * fix state machine viewer on Windows
