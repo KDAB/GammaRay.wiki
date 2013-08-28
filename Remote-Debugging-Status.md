@@ -15,7 +15,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ## Launcher
 * add support for SSH remote launch
-* adjust launch and connect actions to use out-of-process mode by default
+* adjust launch and attach actions to use out-of-process mode by default
 
 ## Tools
 * split core and ui parts
@@ -32,6 +32,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Fonts
 * font preview needs to be rendered on the server side
+* basic core/ui split done
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
