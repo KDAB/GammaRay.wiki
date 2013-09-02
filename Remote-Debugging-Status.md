@@ -82,7 +82,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Selection Models
 * core/ui split [DONE]
-* selection content view does not work remotely yet
+* selection content view does not work remotely yet [IN REVIEW: https://github.com/KDAB/GammaRay/pull/53]
 
 ### Standard Paths
 * core/ui split [DONE]
