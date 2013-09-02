@@ -99,7 +99,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * initial style selection fails
 
 ### Text Codecs
-* core/ui split done
+* core/ui split [DONE]
+* move into plugin [DONE]
 * selected codecs model resets on text change, causing annoying flickering when used remotely
 
 ### Text Documents
