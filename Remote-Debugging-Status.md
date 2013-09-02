@@ -3,7 +3,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ## Core
 * split the ToolFactory for core/ui so we can also split plugins
 * use ToolModel for the plugin info dialog, so we see the server state rather than the client one
-* remote selection model sometimes "oscillates"
+* remote selection model sometimes "oscillates" [DONE]
 * add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
 * compress dataChanged() signals in RemoteModel
 
