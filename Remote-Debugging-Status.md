@@ -22,17 +22,17 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * turn tools with QtWidget dependency into plugins (same for QtGui even?)
 
 ### Action Inspector
-* core/ui split done
+* core/ui split [DONE]
 * triggering actions does not yet work remotely
 * Qt patches https://codereview.qt-project.org/#change,53097 / https://codereview.qt-project.org/#change,55367 are needed to properly view the action model remotely (integrated for Qt 5.1.0 and Qt 4.8.5)
 
 ### Connections
-* core/ui split done
+* core/ui split [DONE]
 * was using a proxy detacher optimization before, still needed considering the remote model (un)monitoring feature?
 
 ### Fonts
 * font preview needs to be rendered on the server side
-* basic core/ui split done
+* basic core/ui split [DONE]
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
@@ -42,33 +42,33 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * glitches in the scene model amplified by remoting
 
 ### KJobs
-* core/ui split done
+* core/ui split [DONE]
 * UI does not depend on KJob and thus could be built even if KJob is not available (e.g. with Qt5)
 
 ### Locales
-* core/ui split done
+* core/ui split [DONE]
 
 ### Messages
-* core/ui split done
+* core/ui split [DONE]
 * qFatal handler still depends on QtWidgets
 
 ### Meta Objects
-* core/ui split done
+* core/ui split [DONE]
 * initial tree expansion still assumes immediately populated model
 
 ### Meta Types
-* core/ui split done
+* core/ui split [DONE]
 
 ### Mimetypes
-* core/ui split done
+* core/ui split [DONE]
 
 ### Models
-* core/ui split done
+* core/ui split [DONE]
 * QModelIndex details shown in the client are not the ones from the server
 * for viewing content of proxy models that overwrite data() https://codereview.qt-project.org/#change,53097 is needed
 
 ### Objects
-* core/ui split done
+* core/ui split [DONE]
 
 ### Object Visualization
 
@@ -85,13 +85,13 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * selection content view does not work remotely yet
 
 ### Standard Paths
-* core/ui split done
+* core/ui split [DONE]
 
 ### State Machines
 
 ### Style
 * needs to be turned into a plugin [DONE]
-* core/ui split done
+* core/ui split [DONE]
 * performance issue: all rendered primitives seem to be transferred initially rather than on demand
 * some states are stuck on "loading..."
 * view properties (height, width, zoom) are not working remotely
@@ -109,14 +109,14 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * block bounding boxes are not shown remotely
 
 ### Timers
-* core/ui split done
+* core/ui split [DONE]
 * periodic view update needs to be moved to the model
 
 ### Web Inspector
 
 ### Widgets
 * needs to be turned into a plugin [DONE]
-* basic core/ui split done
+* basic core/ui split [DONE]
 * "Save As" actions need to send data to the client, to be written into a file there
 * paint analyzer needs to be split in client and server part
 * widget preview does not yet work remotely
