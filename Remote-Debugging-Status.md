@@ -101,7 +101,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Text Codecs
 * core/ui split [DONE]
 * move into plugin [DONE]
-* selected codecs model resets on text change, causing annoying flickering when used remotely
+* selected codecs model resets on text change, causing annoying flickering when used remotely [DONE]
 
 ### Text Documents
 * core/ui split [DONE]
