@@ -6,12 +6,13 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * remote selection model sometimes "oscillates" [DONE]
 * add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
 * compress dataChanged() signals in RemoteModel
+* QIcon serialization across processes does not work unless QRC file is available in both
 
 ## Server
 * automatically pick a different port if the default one is already in use
 
 ## Client
-* properly handle connection errors
+* properly handle connection errors [DONE]
 
 ## Launcher
 * add support for SSH remote launch
@@ -33,6 +34,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Fonts
 * font preview needs to be rendered on the server side
 * basic core/ui split [DONE]
+* triggers a crash on QCoreApplication
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
@@ -50,7 +52,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Messages
 * core/ui split [DONE]
-* qFatal handler still depends on QtWidgets
+* qFatal handler still depends on QtWidgets [DONE]
 
 ### Meta Objects
 * core/ui split [DONE]
@@ -71,6 +73,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 
 ### Object Visualization
+* port me!
 
 ### Resources
 * core/ui split [DONE]
@@ -79,6 +82,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * tree view and splitter setup fails due to lazy model population
 
 ### Script Engines
+* probably unportable, hide in out-of-process mode
 
 ### Selection Models
 * core/ui split [DONE]
@@ -88,6 +92,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 
 ### State Machines
+* port me!
 
 ### Style
 * needs to be turned into a plugin [DONE]
@@ -113,6 +118,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * periodic view update needs to be moved to the model
 
 ### Web Inspector
+* port to built-in remote web inspector access 
 
 ### Widgets
 * needs to be turned into a plugin [DONE]
