@@ -23,7 +23,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Action Inspector
 * core/ui split [DONE]
-* triggering actions does not yet work remotely
+* triggering actions does not yet work remotely [DONE]
 * Qt patches https://codereview.qt-project.org/#change,53097 / https://codereview.qt-project.org/#change,55367 are needed to properly view the action model remotely (integrated for Qt 5.1.0 and Qt 4.8.5)
 
 ### Connections
