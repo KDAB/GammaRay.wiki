@@ -77,7 +77,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Resources
 * core/ui split [DONE]
-* first column doesn't show content remotely
+* first column doesn't show content remotely [DONE]
 * content preview is not yet working remotely (might need on-demand role loading in RemoteModel)
 * tree view and splitter setup fails due to lazy model population
 
@@ -100,8 +100,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * performance issue: all rendered primitives seem to be transferred initially rather than on demand
 * some states are stuck on "loading..."
 * view properties (height, width, zoom) are not working remotely
-* icons are not properly transferred
+* icons are not properly transferred [DONE]
 * initial style selection fails
+* crashes when selecting a different style remotely before showing the style locally/in-probe
 
 ### Text Codecs
 * core/ui split [DONE]
