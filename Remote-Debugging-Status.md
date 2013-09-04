@@ -82,7 +82,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * tree view and splitter setup fails due to lazy model population
 
 ### Script Engines
-* probably unportable, hide in out-of-process mode
+* probably unportable, hide in out-of-process mode [DONE]
 
 ### Selection Models
 * core/ui split [DONE]
