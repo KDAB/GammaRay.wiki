@@ -126,5 +126,5 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * basic core/ui split [DONE]
 * "Save As" actions need to send data to the client, to be written into a file there
 * paint analyzer needs to be split in client and server part
-* widget preview does not yet work remotely
+* widget preview does not yet work remotely [DONE]
 * initial selection happens too early for anything being present for selection
