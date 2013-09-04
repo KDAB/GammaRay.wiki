@@ -34,7 +34,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Fonts
 * font preview needs to be rendered on the server side
 * basic core/ui split [DONE]
-* triggers a crash on QCoreApplication
+* triggers a crash on QCoreApplication [FIXED]
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
@@ -80,6 +80,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * first column doesn't show content remotely [DONE]
 * content preview is not yet working remotely (might need on-demand role loading in RemoteModel)
 * tree view and splitter setup fails due to lazy model population
+* triggers crash in Qt due to QFileIconProvider when used inside a QCoreApplication.
 
 ### Script Engines
 * probably unportable, hide in out-of-process mode [DONE]
