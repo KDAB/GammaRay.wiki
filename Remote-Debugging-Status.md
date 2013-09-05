@@ -93,7 +93,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 
 ### State Machines
-* port me!
+* port me! [IN REVIEW: https://github.com/KDAB/GammaRay/pull/55]
 
 ### Style
 * needs to be turned into a plugin [DONE]
