@@ -6,7 +6,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * remote selection model sometimes "oscillates" [DONE]
 * add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
 * compress dataChanged() signals in RemoteModel
-* QIcon serialization across processes does not work unless QRC file is available in both
+* QIcon serialization across processes does not work unless QRC file is available in both [worked around using explicit pixmap conversion]
 
 ## Server
 * automatically pick a different port if the default one is already in use
@@ -25,7 +25,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Action Inspector
 * core/ui split [DONE]
 * triggering actions does not yet work remotely [DONE]
-* Qt patches https://codereview.qt-project.org/#change,53097 / https://codereview.qt-project.org/#change,55367 are needed to properly view the action model remotely (integrated for Qt 5.1.0 and Qt 4.8.5)
+* Qt patches https://codereview.qt-project.org/#change,53097 / https://codereview.qt-project.org/#change,55367 are needed to properly view the action model remotely (integrated for Qt 5.1.0 and Qt 4.8.5) [DONE]
 
 ### Connections
 * core/ui split [DONE]
@@ -73,14 +73,14 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 
 ### Object Visualization
-* port me!
+* port to populating the graph based on model content rather than raw QObject pointers
 
 ### Resources
 * core/ui split [DONE]
 * first column doesn't show content remotely [DONE]
 * content preview is not yet working remotely (might need on-demand role loading in RemoteModel)
 * tree view and splitter setup fails due to lazy model population
-* triggers crash in Qt due to QFileIconProvider when used inside a QCoreApplication.
+* triggers crash in Qt due to QFileIconProvider when used inside a QCoreApplication [FIXED]
 
 ### Script Engines
 * probably unportable, hide in out-of-process mode [DONE]
@@ -93,7 +93,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 
 ### State Machines
-* port me! [IN REVIEW: https://github.com/KDAB/GammaRay/pull/55]
+* core/ui split [DONE]
 
 ### Style
 * needs to be turned into a plugin [DONE]
