@@ -73,7 +73,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 
 ### Object Visualization
-* port to populating the graph based on model content rather than raw QObject pointers
+* port to populating the graph based on model content rather than raw QObject pointers [DONE]
 
 ### Resources
 * core/ui split [DONE]
@@ -99,7 +99,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * needs to be turned into a plugin [DONE]
 * core/ui split [DONE]
 * performance issue: all rendered primitives seem to be transferred initially rather than on demand
-* some states are stuck on "loading..."
+* some states are stuck on "loading..." [FIXED]
 * view properties (height, width, zoom) are not working remotely
 * icons are not properly transferred [DONE]
 * initial style selection fails
