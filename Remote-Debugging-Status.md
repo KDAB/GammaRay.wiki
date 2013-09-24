@@ -56,7 +56,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Meta Objects
 * core/ui split [DONE]
-* initial tree expansion still assumes immediately populated model
+* initial tree expansion still assumes immediately populated model [DONE]
 
 ### Meta Types
 * core/ui split [DONE]
