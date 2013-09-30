@@ -66,8 +66,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Models
 * core/ui split [DONE]
-* QModelIndex details shown in the client are not the ones from the server
+* QModelIndex details shown in the client are not the ones from the server [DONE]
 * for viewing content of proxy models that overwrite data() https://codereview.qt-project.org/#change,53097 is needed
+* cleanup implementation of remoting, use an identity proxy model on the server side instead of RemoteModelServer. remove need for distinguishing between client/in-probe mode in the GUI. 
 
 ### Objects
 * core/ui split [DONE]
