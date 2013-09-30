@@ -39,7 +39,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
 * basic core/ui split [DONE]
-* scene preview and overlays don't work remotely [IN REVIEW: https://github.com/KDAB/GammaRay/pull/57]
+* scene preview and overlays don't work remotely [DONE]
 * initial scene selection fails [DONE]
 * glitches in the scene model amplified by remoting [DONE]
 
