@@ -32,7 +32,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * was using a proxy detacher optimization before, still needed considering the remote model (un)monitoring feature?
 
 ### Fonts
-* font preview needs to be rendered on the server side
+* font preview needs to be rendered on the server side [DONE]
 * basic core/ui split [DONE]
 * triggers a crash on QCoreApplication [FIXED]
 
