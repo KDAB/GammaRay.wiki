@@ -79,8 +79,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Resources
 * core/ui split [DONE]
 * first column doesn't show content remotely [DONE]
-* content preview is not yet working remotely (might need on-demand role loading in RemoteModel)
-* tree view and splitter setup fails due to lazy model population
+* content preview is not yet working remotely (might need on-demand role loading in RemoteModel) [DONE]
+* tree view and splitter setup fails due to lazy model population [DONE]
 * triggers crash in Qt due to QFileIconProvider when used inside a QCoreApplication [FIXED]
 
 ### Script Engines
