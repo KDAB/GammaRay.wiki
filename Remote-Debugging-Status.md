@@ -101,9 +101,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 * performance issue: all rendered primitives seem to be transferred initially rather than on demand [DONE]
 * some states are stuck on "loading..." [FIXED]
-* view properties (height, width, zoom) are not working remotely
+* view properties (height, width, zoom) are not working remotely [DONE]
 * icons are not properly transferred [DONE]
-* initial style selection fails
+* initial style selection fails [DONE]
 * crashes when selecting a different style remotely before showing the style locally/in-probe
 
 ### Text Codecs
