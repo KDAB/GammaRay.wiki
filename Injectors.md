@@ -4,8 +4,8 @@ This is an overview of the injection methods supported by GammaRay and their lim
 
 ## LD_PRELOAD
 
-* Architecture: any (tested: x86)
-* Operating System: Linux
+* Architecture: any (tested: x86, ARM)
+* Operating System: Linux, QNX
 * Limitations: Broken on some Ubuntu systems due to them building Qt the wrong way, see [Known Issues](https://github.com/KDAB/GammaRay/wiki/Known-Issues).
 * Coverage: all QObjects, all connections
 * Injection time: startup
