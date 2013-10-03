@@ -6,7 +6,7 @@
 
 * [Out-of-process UI / Remote Debugging](https://github.com/KDAB/GammaRay/wiki/Remote-Debugging-Status)
 
-### GammaRay 1.3.2 - TBD
+### GammaRay 1.3.2 - October 2013
 
 * support more Qt5-specific data types
 * fix crash on some QtQuick2 applicaitons
