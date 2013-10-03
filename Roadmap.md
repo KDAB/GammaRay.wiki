@@ -8,6 +8,9 @@
 
 ### GammaRay 1.3.2 - TBD
 
+* support more Qt5-specific data types
+* fix crash on some QtQuick2 applicaitons
+* support VTK6
 * fix compilation with Mac OSX 10.6
 * fix GDB injector on Mac OSX
 * fix launching of bundles on Mac OSX
