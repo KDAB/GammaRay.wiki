@@ -1,4 +1,4 @@
-# Get Involved with Development
+# Get Started
 
 To get started, just contact us by one of the official contact streams (mailing lists, IRC) or just start by filing pull requests here on Github. We'll review them as soon as we can!
 
