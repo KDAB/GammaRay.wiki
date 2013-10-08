@@ -1,6 +1,6 @@
 # How to get Involved
 
-To get started, just contact us by one of the official contact streams (mailing lists, IRC) or just start by filing pull requests here on Github. We'll review them as soon as we can!
+To get started, just contact us by one of the official [contact streams](https://github.com/KDAB/GammaRay/wiki/Contact) (mailing lists, IRC) or just start by filing pull requests here on Github. We'll review them as soon as we can!
 
 ## If you find what looks like a bug
 
