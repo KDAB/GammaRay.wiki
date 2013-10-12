@@ -1,12 +1,20 @@
 Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ## Core
-* split the ToolFactory for core/ui so we can also split plugins
+* split the ToolFactory for core/ui so we can also split plugins [DONE]
+* allow the plugin manager .desktop file scanner to separate core and ui plugins
 * use ToolModel for the plugin info dialog, so we see the server state rather than the client one
 * remote selection model sometimes "oscillates" [DONE]
 * add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
 * compress dataChanged() signals in RemoteModel
 * QIcon serialization across processes does not work unless QRC file is available in both [worked around using explicit pixmap conversion]
+* compile common, core and probe DLLs without linking to Qt5::Widgets:
+    * resource model uses QFileSystemModel and QFileIconProvider
+    * Probe and model inspector use QWidget/QApp for handling selection based on clicked on widget
+    * object recovery on attaching uses QApp
+    * Probe uses QDialog to de-modalize dialogs
+    * Variant to string conversion uses some widget types
+    * non-Q meta object repository contained QGV and QWidget types [FIXED]
 
 ## Server
 * automatically pick a different port if the default one is already in use
@@ -16,7 +24,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ## Launcher
 * add support for SSH remote launch
-* adjust launch and attach actions to use out-of-process mode by default
+* adjust launch and attach actions to use out-of-process mode by default [option available, default still in-process]
 
 ## Tools
 * split core and ui parts
