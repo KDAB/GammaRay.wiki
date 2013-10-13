@@ -12,7 +12,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
     * resource model uses QFileSystemModel and QFileIconProvider
     * Probe and model inspector use QWidget/QApp for handling selection based on clicked on widget
     * object recovery on attaching uses QApp
-    * Probe uses QDialog to de-modalize dialogs
+    * Probe uses QDialog to de-modalize dialogs [FIXED]
     * Variant to string conversion uses some widget types
     * non-Q meta object repository contained QGV and QWidget types [FIXED]
 
