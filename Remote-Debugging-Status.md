@@ -13,7 +13,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
     * Probe and model inspector use QWidget/QApp for handling selection based on clicked on widget
     * object recovery on attaching uses QApp
     * Probe uses QDialog to de-modalize dialogs [FIXED]
-    * Variant to string conversion uses some widget types
+    * Variant to string conversion uses some widget types [FIXED]
     * non-Q meta object repository contained QGV and QWidget types [FIXED]
 
 ## Server
