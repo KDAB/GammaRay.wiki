@@ -10,7 +10,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * QIcon serialization across processes does not work unless QRC file is available in both [worked around using explicit pixmap conversion]
 * compile common, core and probe DLLs without linking to Qt5::Widgets:
     * resource model uses QFileSystemModel and QFileIconProvider
-    * Probe and model inspector use QWidget/QApp for handling selection based on clicked on widget
+    * Probe and model inspector use QWidget/QApp for handling selection based on clicked on widget [FIXED]
     * object recovery on attaching uses QApp [FIXED]
     * Probe uses QDialog to de-modalize dialogs [FIXED]
     * Variant to string conversion uses some widget types [FIXED]
