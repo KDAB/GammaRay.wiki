@@ -8,8 +8,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
 * compress dataChanged() signals in RemoteModel
 * QIcon serialization across processes does not work unless QRC file is available in both [worked around using explicit pixmap conversion]
-* compile common, core and probe DLLs without linking to Qt5::Widgets:
-    * resource model uses QFileSystemModel and QFileIconProvider
+* compile common, core and probe DLLs without linking to Qt5::Widgets: [FIXED]
+    * resource model uses QFileSystemModel and QFileIconProvider [FIXED]
     * Probe and model inspector use QWidget/QApp for handling selection based on clicked on widget [FIXED]
     * object recovery on attaching uses QApp [FIXED]
     * Probe uses QDialog to de-modalize dialogs [FIXED]
