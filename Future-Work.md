@@ -21,6 +21,7 @@ Planned features that are not allocated to a release yet.
 * Show pending events
 * Show loaded translators.
 * Add signal/slot tracking?
+* QTimeZone browser
 
 ### Core
 
