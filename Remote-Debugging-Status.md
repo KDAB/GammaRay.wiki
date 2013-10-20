@@ -28,7 +28,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ## Tools
 * split core and ui parts [DONE]
-* turn tools with QtWidget dependency into plugins [DONE] (same for QtGui even?)
+* turn tools with QtWidget dependency into plugins [DONE] 
+    * same for QtGui even?
 * split plugins with no widget dependencies in their probe part into two DLLs
 
 ### Action Inspector
