@@ -2,7 +2,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ## Core
 * split the ToolFactory for core/ui so we can also split plugins [DONE]
-* allow the plugin manager .desktop file scanner to separate core and ui plugins
+* allow the plugin manager .desktop file scanner to separate core and ui plugins [DONE]
 * use ToolModel for the plugin info dialog, so we see the server state rather than the client one [DONE]
 * remote selection model sometimes "oscillates" [DONE]
 * add deferred QHeaderView configuration also for sort order (lost on column count reset), and possibly other QHeaderView settings as well
@@ -27,8 +27,9 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * adjust launch and attach actions to use out-of-process mode by default [option available, default still in-process]
 
 ## Tools
-* split core and ui parts
-* turn tools with QtWidget dependency into plugins (same for QtGui even?)
+* split core and ui parts [DONE]
+* turn tools with QtWidget dependency into plugins [DONE] (same for QtGui even?)
+* split plugins with no widget dependencies in their probe part into two DLLs
 
 ### Action Inspector
 * core/ui split [DONE]
@@ -43,6 +44,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * font preview needs to be rendered on the server side [DONE]
 * basic core/ui split [DONE]
 * triggers a crash on QCoreApplication [FIXED]
+* split plugin into probe and ui part
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
@@ -83,6 +85,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Object Visualization
 * port to populating the graph based on model content rather than raw QObject pointers [DONE]
+* split plugin into probe and ui part
 
 ### Resources
 * core/ui split [DONE]
@@ -97,12 +100,14 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Selection Models
 * core/ui split [DONE]
 * selection content view does not work remotely yet [DONE]
+* split plugin into probe and ui part
 
 ### Standard Paths
 * core/ui split [DONE]
 
 ### State Machines
 * core/ui split [DONE]
+* split plugin into probe and ui part
 
 ### Style
 * needs to be turned into a plugin [DONE]
@@ -118,6 +123,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * core/ui split [DONE]
 * move into plugin [DONE]
 * selected codecs model resets on text change, causing annoying flickering when used remotely [DONE]
+* split plugin into probe and ui part [DONE]
 
 ### Text Documents
 * core/ui split [DONE]
@@ -127,6 +133,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Timers
 * core/ui split [DONE]
 * periodic view update needs to be moved to the model
+* split plugin into probe and ui part
 
 ### Web Inspector
 * WebKit 1 inspection not available remotely - show information message [DONE]
