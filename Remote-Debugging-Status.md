@@ -45,7 +45,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * font preview needs to be rendered on the server side [DONE]
 * basic core/ui split [DONE]
 * triggers a crash on QCoreApplication [FIXED]
-* split plugin into probe and ui part
+* split plugin into probe and ui part [DONE]
 
 ### Graphics Scene
 * needs to be turned into a plugin [DONE]
@@ -101,14 +101,14 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Selection Models
 * core/ui split [DONE]
 * selection content view does not work remotely yet [DONE]
-* split plugin into probe and ui part
+* split plugin into probe and ui part [DONE]
 
 ### Standard Paths
 * core/ui split [DONE]
 
 ### State Machines
 * core/ui split [DONE]
-* split plugin into probe and ui part
+* split plugin into probe and ui part [DONE]
 
 ### Style
 * needs to be turned into a plugin [DONE]
@@ -134,7 +134,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Timers
 * core/ui split [DONE]
 * periodic view update needs to be moved to the model
-* split plugin into probe and ui part
+* split plugin into probe and ui part [DONE]
 
 ### Web Inspector
 * WebKit 1 inspection not available remotely - show information message [DONE]
