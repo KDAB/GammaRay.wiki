@@ -30,7 +30,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * split core and ui parts [DONE]
 * turn tools with QtWidget dependency into plugins [DONE] 
     * same for QtGui even?
-* split plugins with no widget dependencies in their probe part into two DLLs
+* split plugins with no widget dependencies in their probe part into two DLLs [DONE]
 
 ### Action Inspector
 * core/ui split [DONE]
@@ -86,7 +86,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Object Visualization
 * port to populating the graph based on model content rather than raw QObject pointers [DONE]
-* split plugin into probe and ui part
+* split plugin into probe and ui part [DONE]
 
 ### Resources
 * core/ui split [DONE]
