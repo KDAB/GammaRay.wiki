@@ -17,7 +17,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
     * non-Q meta object repository contained QGV and QWidget types [FIXED]
 
 ## Server
-* automatically pick a different port if the default one is already in use
+* automatically pick a different port if the default one is already in use [DONE]
 
 ## Client
 * properly handle connection errors [DONE]
