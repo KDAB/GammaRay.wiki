@@ -8,6 +8,14 @@ The way GammaRay injects itself into the analyzed application requires dynamic l
 
 The solution would be "static injection", similar to what QtCreator does with the QML debugger, statically linking GammaRay in to the application. This has not been implemented yet. Also note that this will not work with GammaRay plug-ins, those would need to be linked statically as well.
 
+### QtQuick 2 key event handling misbehaves
+
+The key event handling code in Qt Quick 2 changes behavior depending on whether its signals are connected or not. However, Qt also considers all signal to be connected if a signal spy callback (not to be confused with QSignalSpy) is registered. This is done by the GammaRay timer plug-in.
+
+We do not know yet why Qt behaves this way, ie. if there is a valid reason for this, or if this is a simple bug.
+
+As a workaround, remove the timer plug-in (gammaray_timertop_plugin.so/dll) from your GammaRay installation.
+
 ## Linux
 
 ### Preloading fails with -Bsymbolic-function
