@@ -2,9 +2,11 @@
 
 ## Release Plan
 
-### GammaRay 2.0.0 - TBD
+### GammaRay 2.0.0 - January 2014
 
 * [Out-of-process UI / Remote Debugging](https://github.com/KDAB/GammaRay/wiki/Remote-Debugging-Status)
+* multi-probe support
+* probe usable on targets without QtWidget available
 
 ### GammaRay 1.3.2 - October 2013
 
