@@ -7,6 +7,7 @@
 * [Out-of-process UI / Remote Debugging](https://github.com/KDAB/GammaRay/wiki/Remote-Debugging-Status)
 * multi-probe support
 * probe usable on targets without QtWidget available
+* show arguments of monitored signals
 
 ### GammaRay 1.3.2 - October 2013
 
