@@ -56,7 +56,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### KJobs
 * core/ui split [DONE]
-* UI does not depend on KJob and thus could be built even if KJob is not available (e.g. with Qt5)
+* UI does not depend on KJob and thus could be built even if KJob is not available (e.g. with Qt5) [DONE]
 
 ### Locales
 * core/ui split [DONE]
@@ -139,7 +139,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 ### Web Inspector
 * WebKit 1 inspection not available remotely - show information message [DONE]
 * WebKit 2 inspection:
-    * enable developer mode automatically
+    * enable developer mode automatically [partial - only with experimental module loaded already]
     * use hostname and port from the GammaRay connection
     * environment variable apparently not set early enough
 
@@ -147,6 +147,6 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * needs to be turned into a plugin [DONE]
 * basic core/ui split [DONE]
 * "Save As" actions need to send data to the client, to be written into a file there
-* paint analyzer needs to be split in client and server part
+* paint analyzer needs to be split in client and server part [DONE]
 * widget preview does not yet work remotely [DONE]
 * initial selection happens too early for anything being present for selection
