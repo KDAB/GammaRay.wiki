@@ -140,8 +140,8 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 * WebKit 1 inspection not available remotely - show information message [DONE]
 * WebKit 2 inspection:
     * enable developer mode automatically [partial - only with experimental module loaded already]
-    * use hostname and port from the GammaRay connection
-    * environment variable apparently not set early enough
+    * use hostname and port from the GammaRay connection [DONE]
+    * environment variable apparently not set early enough [DONE]
 
 ### Widgets
 * needs to be turned into a plugin [DONE]
