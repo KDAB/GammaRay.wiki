@@ -12,7 +12,7 @@ This is an overview of the injection methods supported by GammaRay and their lim
 * Performance: no impact
 * Note: default on Linux for startup injection
 
-## GDB
+## GDB/LLDB
 
 * Architecture: any (tested: x86)
 * Operating System: Linux, Mac OS X
