@@ -6,6 +6,10 @@
 
 * Aggregated property view combining static, dynamic and non-QObject property views.
 
+### GammaRay 2.0.1 - TBD
+
+* LLDB injector (enables Mac OSX 10.9 support)
+
 ### GammaRay 2.0.0 - January 2014
 
 * [Out-of-process UI / Remote Debugging](https://github.com/KDAB/GammaRay/wiki/Remote-Debugging-Status)
