@@ -14,6 +14,12 @@ This will launch the application with GammaRay attached to it right from the sta
 Starting from GammaRay 1.1, launching applications is also available in the graphical user interface. Launch GammaRay without command line arguments (or use the menu shortcut if you have one), select the "Launch" tab. There you can select the executable to launch as well as optional command line arguements to pass to it.
 
 
+### On an embedded target
+
+If you want to run the GammaRay UI on a different machine, which is commonly the case for embedded targets, you can proceed as described in the command line section above, with the extra "--inject-only" argument passed to GammaRay. Then follow the instructions below on how to connect to a already running instance.
+
+Only available in GammaRay 2.0 or newer.
+
 
 ## Attaching to a running application
 
@@ -28,3 +34,21 @@ This will attach GammaRay to the application running with process id "\<pid\>". 
 
 Launch GammaRay without command line arguments (or use the menu shortcut if you have one) to bring up the GammaRay UI. It will show you a list of processes GammaRay can attach to, ie. those with the same build settings and Qt version as your GammaRay instance. From GammaRay 1.1 onward you'll find the process list on the "Attach" tab.
 
+### On an embedded target
+
+If you want to run the GammaRay UI on a different machine, which is commonly the case for embedded targets, you can proceed as described in the command line section above, with the extra "--inject-only" argument passed to GammaRay. Then follow the instructions below on how to connect to a already running instance.
+
+Only available in GammaRay 2.0 or newer.
+
+
+## Connect to an already running instance
+
+Only available in GammaRay 2.0 or newer.
+
+### On the command line
+
+Run "gammaray --connect <host>:<port>", and insert the IP address or host name of the target device, and if needed the port number accordingly. The port number can usually be omitted if there's only a single GammaRay instance active on the target. The port number to use is printed on the command line after injection as described above.
+
+### With a graphical user interface
+
+Launch GammaRay without any command line arguments to get to the launcher UI. Select the "Connect" tab. Depending on your network setup active targets will be already listed here and can simply be selected from the list. Manual entry of host name or IP address, and if necessary the port number is also possible.
