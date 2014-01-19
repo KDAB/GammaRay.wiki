@@ -5,6 +5,7 @@
 ### GammaRay 2.1.0 - TBD
 
 * Aggregated property view combining static, dynamic and non-QObject property views.
+* Support for Qt5Qml data types.
 
 ### GammaRay 2.0.1 - TBD
 
