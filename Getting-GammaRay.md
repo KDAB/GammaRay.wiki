@@ -11,7 +11,8 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 ### Requirements for compiling and using it:
 
 * Qt (obviously)
-   * Supported: 4.7, 4.8, 5.0, 5.1, 5.2
+   * Supported: 4.8, 5.1, 5.2
+   * Previously supported (likely to work with older versions, or some extra #ifdefs): 4.7, 5.0
    * Untested but might work: 4.6 (older ones wont work for sure)
    * Having a developer build of Qt (with private headers available) will enable more features
 * CMake >= 2.8.9
