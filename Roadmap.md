@@ -10,6 +10,7 @@
 ### GammaRay 2.0.1 - TBD
 
 * LLDB injector (enables Mac OSX 10.9 support)
+* fix various cases where client and server states get out of sync
 
 ### GammaRay 2.0.0 - January 2014
 
