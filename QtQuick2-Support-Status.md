@@ -15,8 +15,10 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ### Visual scene inspector
 
-* sceme selector
-* scene model following visual parents
+* scene selector [DONE]
+* scene model following visual parents [DONE]
+* * highlight visible items
+* * type icons as in the widget model
 * scene preview, selected item shows bounding box, child area, baseline, margins, etc.
 
 ### Type support
