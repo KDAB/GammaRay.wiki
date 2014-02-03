@@ -10,6 +10,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 * properties for QQmlComponent, QQmlContext, QQmlEngine [DONE]
 * display of QQmlError [DONE]
 * support for QQmlListProperty
+* display QML IDs in the object tree
 
 ## QtQuick2 Scene Inspector Plug-in
 
@@ -45,5 +46,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 * focus debugging?
 * QtQuick controls layouting - similar to what we have for widgets?
+* visualize implicit sizes
+  * warn about MouseAreas or Items with children that have size 0,0
 * visualize states and transitions?
 * visualize layers, anchors, etc?
