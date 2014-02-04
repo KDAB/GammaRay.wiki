@@ -11,11 +11,17 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 * display of QQmlError [DONE]
 * support for QQmlListProperty
 * display QML IDs in the object tree
+* QML binding/property dependency tree visualizer
+  * static: Figure out binding dependencies from the internal QML engine housekeeping
+  * dynamic: Figure out binding dependencies from signal spy (only for bindings that changed at least once)
+    * only if static not possible
 
 ## QtQuick2 Scene Inspector Plug-in
 
 ### Visual scene inspector
 
+* Display QML source file if available
+  * synchronize scene selector with selecting element in source code text edit
 * scene selector [DONE]
 * scene model following visual parents [DONE]
      * highlight visible items [DONE]
