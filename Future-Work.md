@@ -62,3 +62,6 @@ Planned features that are not allocated to a release yet.
 * Eg. number of created objects of a certain type, number of send signals/events, timer frequencies, etc, mostly interesting for QML where there are no good high-level profiling tools yet.
 
 * ...
+#### QtQuick 2
+
+* See [QtQuick2 page](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
