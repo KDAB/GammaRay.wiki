@@ -33,6 +33,9 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
   * Use icons at anchors border to visualize anchor type
   * Visualize margins
   * Specially mark items that have hardcoded x and y positions instead of using anchors
+* Animation debugger
+  * slow down animations with QUnifiedTimer::instance()->setSlowModeEnabled() and setSlowdownFactor()
+  * Manually trigger animations
 
 ### Type support
 
