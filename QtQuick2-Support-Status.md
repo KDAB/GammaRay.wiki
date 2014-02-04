@@ -58,7 +58,9 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ## Unsorted ideas
 
-* focus debugging?
+* focus debugging
+  * show icons in tree view to see which items have activeFocus and which have focus set to true
+  * maybe even key event debugging - record which items got the key event and which items accepted/ignored it
 * QtQuick controls layouting - similar to what we have for widgets?
 * visualize implicit sizes
   * warn about MouseAreas or Items with children that have size 0,0
