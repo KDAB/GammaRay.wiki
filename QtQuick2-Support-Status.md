@@ -36,6 +36,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 * Animation debugger
   * slow down animations with QUnifiedTimer::instance()->setSlowModeEnabled() and setSlowdownFactor()
   * Manually trigger animations
+* QSGNode tree viewer
 
 ### Type support
 
@@ -66,3 +67,4 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
   * warn about MouseAreas or Items with children that have size 0,0
 * visualize states and transitions?
 * visualize layers, etc?
+* mouse/key/touch event forwarding for remote control
