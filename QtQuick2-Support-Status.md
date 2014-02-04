@@ -28,6 +28,11 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
      * mark out-of-view items?
      * type icons as in the widget model [PARTIAL]
 * scene preview, selected item shows bounding box, child area, baseline, margins, etc.
+* Anchor visualization
+  * Selecting an item should also display a transparent rectangle overlay of all items it is anchored too
+  * Use icons at anchors border to visualize anchor type
+  * Visualize margins
+  * Specially mark items that have hardcoded x and y positions instead of using anchors
 
 ### Type support
 
@@ -55,4 +60,4 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 * visualize implicit sizes
   * warn about MouseAreas or Items with children that have size 0,0
 * visualize states and transitions?
-* visualize layers, anchors, etc?
+* visualize layers, etc?
