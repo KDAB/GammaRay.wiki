@@ -18,7 +18,17 @@ As a workaround, remove the timer plug-in (gammaray_timertop_plugin.so/dll) from
 
 ## Linux
 
-### Preloading fails with -Bsymbolic-function
+### Preloading
+
+When launching an application using the Preload-Injector method, you may get this output:
+
+    Error: Symbol is not marked as relocatable: qt_startup_hook
+
+The _qt_startup_hook_ function is the entry point in qtcore we try to overwrite in order to hook ourselves into the target application. If this symbol isn't marked as relocatable (e.g. `readelf --relocs --wide  /path/to/Qt5Core.so | grep qt_startup_hook` returns nothing), then the Preload-Injector method cannot function.
+
+There are multiple causes for this issue.
+
+#### Preloading fails with -Bsymbolic-function
 
 If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, references to global functions are bind to the shared object internally. The definition of the function is now fixed and cant be overwritten by preloading. Note that this is different from using -reduce-relocations from Qt's configure command, this will add exceptions for the preloading hooks we (and also e.g. Squish) need.
 
@@ -30,7 +40,7 @@ Affected distros:
 
 If you are affected by this, try the gdb or style injectors instead, using the "-i" command line option.
 
-### Preloading fails with -reduce-relocations and the gold linker
+#### Preloading fails with -reduce-relocations and the gold linker
 
 Similar issue as the one above, but here also the -reduce-relocations flag of Qt's configure is affected. The gold linker does not seem to support adding exceptions to the -Bsymbolic-functions option yet, so the hooks we need in QtCore wont work. (Issue is tracked here: http://sourceware.org/bugzilla/show_bug.cgi?id=13577 [Marked as RESOLVED])
 
