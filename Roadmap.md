@@ -7,7 +7,7 @@
 * Aggregated property view combining static, dynamic and non-QObject property views.
 * [Qt5Qml/Qt5Quick support](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
 
-### GammaRay 2.0.1 - TBD
+### GammaRay 2.0.1 - February 2014
 
 * LLDB injector (enables Mac OSX 10.9 support)
 * fix various cases where client and server states get out of sync
