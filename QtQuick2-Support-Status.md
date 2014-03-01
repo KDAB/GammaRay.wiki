@@ -2,7 +2,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ## Core
 
-* allow plug-ins to add custom property editor pages
+* allow plug-ins to add custom property editor pages [DONE]
 * allow navigating to objects referred to in properties
 
 ## QML Support Plug-in
@@ -10,7 +10,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 * properties for QQmlComponent, QQmlContext, QQmlEngine [DONE]
 * display of QQmlError [DONE]
 * support for QQmlListProperty
-* display QML IDs in the object tree
+* display QML IDs in the object tree [DONE]
 * QML binding/property dependency tree visualizer
   * static: Figure out binding dependencies from the internal QML engine housekeeping
   * dynamic: Figure out binding dependencies from signal spy (only for bindings that changed at least once)
@@ -18,7 +18,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ## QtQuick2 Scene Inspector Plug-in
 
-### Visual scene inspector
+### Item tree inspector
 
 * Display QML source file if available
   * synchronize scene selector with selecting element in source code text edit
@@ -27,16 +27,32 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
      * highlight visible items [DONE]
      * mark out-of-view items?
      * type icons as in the widget model [PARTIAL]
-* scene preview, selected item shows bounding box, child area, baseline, margins, etc.
+* Animation debugger
+  * slow down animations with QUnifiedTimer::instance()->setSlowModeEnabled() and setSlowdownFactor()
+  * Manually trigger animations
+* visualize states and transitions (separate property tab with QSM-like visualization)
+
+### Live Preview
+
+* selected item shows bounding box, implicit size, child area, baseline, margins, etc.
 * Anchor visualization
   * Selecting an item should also display a transparent rectangle overlay of all items it is anchored too
   * Use icons at anchors border to visualize anchor type
   * Visualize margins
   * Specially mark items that have hardcoded x and y positions instead of using anchors
-* Animation debugger
-  * slow down animations with QUnifiedTimer::instance()->setSlowModeEnabled() and setSlowdownFactor()
-  * Manually trigger animations
-* QSGNode tree viewer
+* item picking
+* mouse/key/touch event forwarding for remote control
+
+### Scene graph inspector
+
+* Synchronize selection with item tree [DONE]
+* Geometry node:
+  * show material shaders [DONE]
+  * show attribute data [DONE]
+    * allow to specify attribute semantics (color, coordinate, etc)
+  * show material textures
+* Transform node:
+  * display QMatrix4x4
 
 ### Type support
 
@@ -65,6 +81,4 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 * QtQuick controls layouting - similar to what we have for widgets?
 * visualize implicit sizes
   * warn about MouseAreas or Items with children that have size 0,0
-* visualize states and transitions?
 * visualize layers, etc?
-* mouse/key/touch event forwarding for remote control
