@@ -79,8 +79,8 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
   * show how much memory is used in total by the image cache
   * actually show which images are cached right now
 * JS engine memory usage details
-  * Show how often garbage collection has run
-  * Show how much memory the JS engine uses
+  * Show how often garbage collection has run, how long a GC run took, ...
+  * Show how much memory the JS engine uses, and what the limit for triggering GC is etc
 * focus debugging
   * show icons in tree view to see which items have activeFocus and which have focus set to true
   * maybe even key event debugging - record which items got the key event and which items accepted/ignored it
