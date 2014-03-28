@@ -7,6 +7,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ## QML Support Plug-in
 
+* Show attached properties of an object
 * properties for QQmlComponent, QQmlContext, QQmlEngine [DONE]
 * display of QQmlError [DONE]
 * support for QQmlListProperty
