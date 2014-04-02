@@ -3,7 +3,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 ## Core
 
 * allow plug-ins to add custom property editor pages [DONE]
-* allow navigating to objects referred to in properties
+* allow navigating to objects referred to in properties [DONE]
 
 ## QML Support Plug-in
 
@@ -35,14 +35,14 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ### Live Preview
 
-* selected item shows bounding box, implicit size, child area, baseline, margins, etc.
+* selected item shows bounding box, implicit size, child area, baseline, margins, etc. [DONE]
 * Anchor visualization
   * Selecting an item should also display a transparent rectangle overlay of all items it is anchored too
   * Use icons at anchors border to visualize anchor type
-  * Visualize margins
+  * Visualize margins [DONE]
   * Specially mark items that have hardcoded x and y positions instead of using anchors
 * item picking
-* mouse/key/touch event forwarding for remote control
+* mouse/key/touch event forwarding for remote control [DONE]
 
 ### Scene graph inspector
 
@@ -58,7 +58,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 ### Type support
 
 * properties for QQuickWindow/View [DONE]
-* properties for QQuickItem
+* properties for QQuickItem [DONE]
 
 ### Integration
 
