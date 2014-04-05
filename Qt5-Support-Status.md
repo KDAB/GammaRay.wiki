@@ -29,7 +29,7 @@ ok
 * shape/bounding box and coordinate system overlay is not drawn with a cosmetic 1px pen anymore, but pen size scales now
 
 ### KJobs
-* not built at the moment, buildsystem needs porting to KF5
+* not built at the moment, buildsystem needs porting to KF5 [DONE]
 
 ### Locales
 * creates an object that is visible in object tree [FIXED]
