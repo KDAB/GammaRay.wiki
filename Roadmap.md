@@ -6,6 +6,7 @@
 
 * Aggregated property view combining static, dynamic and non-QObject property views.
 * [Qt5Qml/Qt5Quick support](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
+* Probe ABI auto-detection on Linux, Mac and Windows.
 
 ### GammaRay 2.0.1 - February 2014
 
