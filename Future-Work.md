@@ -15,7 +15,6 @@ Planned features that are not allocated to a release yet.
 * Show smart pointer refcounts?
 * Show filesystem watchers?
 * Show locale information. or application information.
-* Show ClassInfo of available types.
 * Show running threads
 * Show running event loops
 * Show pending events
