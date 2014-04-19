@@ -25,7 +25,6 @@ Planned features that are not allocated to a release yet.
 
 ### Core
 
-* Support for multiple probes for different BIC configurations (debug vs. release, different compilers or Qt versions), and dynamic selection of the appropriate one.
 * Add generic infrastructure for reporting detected problems in a central place, such as:
     * shortcut conflicts
     * modeltest issues
