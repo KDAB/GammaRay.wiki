@@ -8,6 +8,15 @@
 * [Qt5Qml/Qt5Quick support](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
 * Probe ABI auto-detection on Linux, Mac and Windows.
 
+### GammaRay 2.0.2 - April 2014
+
+* Restore compatibility with Qt4.7
+* Avoid leaking shared-memory in case of crashes of gammaray-client
+* Fix various crashes
+* Fix various crashes with heavily multithreaded debuggees
+* Fix unecessary value limits in property editor for QPointF, QSizeF, etc
+* Improve property editor value loading performance
+
 ### GammaRay 2.0.1 - February 2014
 
 * LLDB injector (enables Mac OSX 10.9 support)
