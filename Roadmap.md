@@ -9,6 +9,9 @@
 * Probe ABI auto-detection on Linux, Mac and Windows.
 * Support to navigate to objects that are property values.
 * Plug-ins can now add specialized tabs to the property view.
+* Support adding and deleting dynamic QObject properties.
+* Support for "hidden" plug-ins, ie. plug-ins that only provide type support but no own tool view.
+* Support KF5 in the KJob tracker plug-in.
 
 ### GammaRay 2.0.2 - April 2014
 
