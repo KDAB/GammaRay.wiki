@@ -31,5 +31,6 @@ That's not the end though, GammaRay is designed to be extendable for additional 
 * [Contact](https://github.com/KDAB/GammaRay/wiki/Contact)
 * [Roadmap](https://github.com/KDAB/GammaRay/wiki/Roadmap)
 * [Future Work](https://github.com/KDAB/GammaRay/wiki/Future-Work)
+* [Developing GammaRay](https://github.com/KDAB/GammaRay/wiki/Developing-GammaRay)
 * [Talks and Publications](https://github.com/KDAB/GammaRay/wiki/Talks-and-Publications-covering-GammaRay)
 * [API docs](http://docs.kdab.com/gammaray/)
