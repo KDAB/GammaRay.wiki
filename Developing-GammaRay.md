@@ -15,3 +15,7 @@ There's also variables for doing the same with Valgrind, see processinjector.cpp
 ### Windows
 
 TODO
+
+## Debugging the client
+
+Attaching to the client at runtime is straightforward (gammaray-client.exe, not gammaray.exe!), in order to debug its startup, launch it manually (on Unix it's in $PREFIX/lib/gammaray/libexec), and pass host name and port as command line arguments.
