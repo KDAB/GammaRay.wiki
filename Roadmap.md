@@ -13,6 +13,7 @@
 * Support for "hidden" plug-ins, ie. plug-ins that only provide type support but no own tool view.
 * Support KF5 in the KJob tracker plug-in.
 * Support for Qt 5.4 object creation/destruction callbacks.
+* Improved connection view, and support for viewing connections in Qt5 applications.
 
 ### GammaRay 2.0.2 - April 2014
 
