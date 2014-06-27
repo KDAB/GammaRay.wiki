@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.1.0 - TBD
+### GammaRay 2.1.0 - June 2014
 
 * Aggregated property view combining static, dynamic and non-QObject property views.
 * [Qt5Qml/Qt5Quick support](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
