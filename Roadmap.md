@@ -2,10 +2,20 @@
 
 ## Release Plan
 
+### GammaRay 2.2.0 - TBD
+
+### GammaRay 2.1.1 - TBD
+
 ### GammaRay 2.1.0 - June 2014
 
 * Aggregated property view combining static, dynamic and non-QObject property views.
 * [Qt5Qml/Qt5Quick support](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
+    * QML item tree browser
+    * QtQuick scene graph browser
+    * QtQuick scene remote view, with anchor layout overlays and event forwarding
+    * Access to QtQuick item shaders and geometry
+    * Focus indicators and input event indicators
+    * In-target item picking
 * Probe ABI auto-detection on Linux, Mac and Windows.
 * Support to navigate to objects that are property values.
 * Plug-ins can now add specialized tabs to the property view.
