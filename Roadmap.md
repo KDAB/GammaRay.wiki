@@ -4,7 +4,18 @@
 
 ### GammaRay 2.2.0 - TBD
 
+* New signal monitor and object lifetime plotter plug-in.
+* Support displaying of QQmlListProperty contents.
+* Expose signal/slot spy callback API to plug-ins.
+
 ### GammaRay 2.1.1 - TBD
+
+* Fix invoking non-slot methods with arguments.
+* Fix QtQuick2 preview not showing any content with Qt 5.2 or older.
+* Fix crash when encountering tooltips in Qt5 targets.
+* Fix deadlock in object list model.
+* Fix QGraphicsView scene selection in in-process mode.
+* Fix debug message handler for Qt5.
 
 ### GammaRay 2.1.0 - June 2014
 
