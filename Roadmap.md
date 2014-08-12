@@ -4,6 +4,7 @@
 
 ### GammaRay 2.2.0 - TBD
 
+* New translation inspector plug-in.
 * New signal monitor and object lifetime plotter plug-in.
 * Support displaying of QQmlListProperty contents.
 * Expose signal/slot spy callback API to plug-ins.
