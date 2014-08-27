@@ -9,7 +9,7 @@
 * Support displaying of QQmlListProperty contents.
 * Expose signal/slot spy callback API to plug-ins.
 
-### GammaRay 2.1.1 - TBD
+### GammaRay 2.1.1 - August 2014
 
 * Fix invoking non-slot methods with arguments.
 * Fix QtQuick2 preview not showing any content with Qt 5.2 or older.
