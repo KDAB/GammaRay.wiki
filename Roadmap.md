@@ -17,6 +17,8 @@
 * Fix deadlock in object list model.
 * Fix QGraphicsView scene selection in in-process mode.
 * Fix debug message handler for Qt5.
+* A missing relocatable startup hook is no longer fatal with Qt 5.4.
+* Fix Qt 5.4 compatibility of the QtQuick2 preview.
 
 ### GammaRay 2.1.0 - June 2014
 
