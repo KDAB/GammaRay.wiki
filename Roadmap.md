@@ -8,6 +8,7 @@
 * New signal monitor and object lifetime plotter plug-in.
 * Support displaying of QQmlListProperty contents.
 * Expose signal/slot spy callback API to plug-ins.
+* Support for QQmlTimer in the timertop plug-in.
 
 ### GammaRay 2.1.1 - August 2014
 
