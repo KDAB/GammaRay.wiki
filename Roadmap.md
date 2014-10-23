@@ -17,6 +17,15 @@
 * Fix handling of large images in the resource browser.
 * Support for manually emitting signals, and improved method display.
 
+### GammaRay 2.1.2 - October 2014
+
+* Fix crash when selecting the scene graph root node.
+* Fix two asserts in Qt 5.4 when dealing with connections to slot objects.
+* Fix build with Vivante OpenGL ES2 stack.
+* Build fixes for Android.
+* Fix build issues with Qt5.4 and Clang.
+* Fix minor compiler warnings and Coverity Scan issues.
+
 ### GammaRay 2.1.1 - August 2014
 
 * Fix invoking non-slot methods with arguments.
