@@ -11,15 +11,16 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 ### Requirements for compiling and using it:
 
 * Qt (obviously)
-   * Supported: 4.8, 5.2, 5.3
+   * Supported: 4.8, 5.2, 5.3, 5.4
    * Previously supported (likely to work with older versions, or some extra #ifdefs): 4.7, 5.0, 5.1
    * Untested but might work: 4.6 (older ones wont work for sure)
    * Having a developer build of Qt (with private headers available) will enable more features
-* CMake >= 2.8.9
+* CMake >= 2.8.11
+* GCC >= 4.6 or MSVC >= 2010 or Clang >= 3.1, ie. a compiler supporting some basic C++11 already
 
 The following libraries enable extra features when found on your system at compile time:
 * librt (Linux only), enables the timer profiler
-* GraphViz, enables the QStateMachine debugger
+* GraphViz, enables the basic QStateMachine debugger, or KDSME for a more advanced QStateMachine visualization
 * VTK, enables object hierarchy visualization
 * KDE4 or KF5 KCoreAddons, enables the KJob tracker plug-in
 
@@ -28,13 +29,13 @@ The following runtime dependencies are recommended:
 
 ### Building
 
-Easist way to get the source is cloning the Git repository:
+Easiest way to get the source is cloning the Git repository:
 
     git clone git://github.com/KDAB/GammaRay.git
 
 A ZIP download is also available:
 
-* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.0.0>
+* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.2.0>
 * Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
 * Past Releases: <https://github.com/KDAB/GammaRay/tags>
 
