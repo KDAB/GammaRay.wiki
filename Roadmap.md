@@ -2,7 +2,11 @@
 
 ## Release Plan
 
-### GammaRay 2.2.0 - TBD
+### GammaRay 2.3.0 - TBD
+
+### GammaRay 2.2.1 - TBD
+
+### GammaRay 2.2.0 - October 2014
 
 * New translation inspector plug-in.
 * New signal monitor and object lifetime plotter plug-in.
