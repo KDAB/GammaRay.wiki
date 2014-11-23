@@ -4,7 +4,12 @@
 
 ### GammaRay 2.3.0 - TBD
 
+* Add QtBluetooth support.
+* Support local sockets next to TCP for connecting to the probe.
+
 ### GammaRay 2.2.1 - TBD
+
+* Fix spawning a large amounts of threads in the process list on slower machines.
 
 ### GammaRay 2.2.0 - October 2014
 
