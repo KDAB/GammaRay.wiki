@@ -6,10 +6,20 @@
 
 * Add QtBluetooth support.
 * Support local sockets next to TCP for connecting to the probe.
+* Change probe plugin loading to be compatible with Android .apk restrictions.
+* Don't generate backtraces for GammaRay-caused qWarnings.
+* Also show properties defined in a meta object in the meta object browser.
+* Add non-QObject meta object found via QMetaType to the meta object browser (finds Q_GADGETs with Qt 5.5).
 
 ### GammaRay 2.2.1 - TBD
 
 * Fix spawning a large amounts of threads in the process list on slower machines.
+* Add GAMMARAY_BUILD_UI build option to only build the non-UI parts, useful for embedded targets.
+* Workarounds for QSortFilterProxyModel regression introduced in qtbase commit bec1854cc0.
+* Updates for KDSME API changes.
+* Use the preload injector by default on Mac for Qt >= 5.4.
+* Fix probe ABI detection on Mac bundles.
+* Fix asserts caused by icon loading in QCoreApplication-only targets.
 
 ### GammaRay 2.2.0 - October 2014
 

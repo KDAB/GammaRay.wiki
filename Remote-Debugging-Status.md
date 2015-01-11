@@ -133,7 +133,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Timers
 * core/ui split [DONE]
-* periodic view update needs to be moved to the model
+* periodic view update needs to be moved to the model [FIXED]
 * split plugin into probe and ui part [DONE]
 
 ### Web Inspector

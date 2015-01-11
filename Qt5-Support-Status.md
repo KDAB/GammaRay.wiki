@@ -6,7 +6,7 @@ This page is used to track the status of support for Qt5 throughout GammaRay. Th
 * Style injector not working [FIXED]
 * Using the system style in the main window if the host application uses a custom style does not seem to work
 * Injecting into a QGuiApplication causes an endless loop [FIXED]
-* About dialogs have no logos anymore
+* About dialogs have no logos anymore [FIXED]
 
 ## Launcher
 * Qt5 detection in Windows/Mac process list missing [FIXED]
@@ -53,10 +53,10 @@ not yet tested
 seems fine
 
 ### Objects
-* inbound/outbound connection tabs disabled, callbacks gone in Qt5
+* inbound/outbound connection tabs disabled, callbacks gone in Qt5 [FIXED]
 * invoking slots triggers "QMetaType::registerType: Binary compatibility break -- Type flags for type 'Qt::ConnectionType' [1290] don't match. Previously registered TypeFlags(0x13), now registering TypeFlags(0x113)." [FIXED]
 
-property editor not yet tested in detail
+property editor works fine
 
 ### Object Visualization
 * not built due to lack of a Qt5 port of VTK
@@ -83,11 +83,11 @@ seems fine
 seems fine
 
 ### Timers
-* processing time not available (hooks gone?)
-* max processing time not always set to "N/A"
+* processing time not available [FIXED]
+* max processing time not always set to "N/A" [FIXED]
 * total wakeup count is 0 for repeated singleshot timers (see trafficlight example)
 * columns are too narrow
-* triggers an assert in Qt when encountering a QTimer from a different thread
+* triggers an assert in Qt when encountering a QTimer from a different thread [WORKED AROUND]
 
 ### Web Inspector
 * can't be built (build system issue after QtWebKit/QtWebKitWidgets split) [FIXED]

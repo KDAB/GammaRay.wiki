@@ -53,7 +53,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
     * allow to specify attribute semantics (color, coordinate, etc)
   * show material textures
 * Transform node:
-  * display QMatrix4x4
+  * display QMatrix4x4 [DONE]
 
 ### Type support
 
@@ -72,7 +72,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ### Timer Profiler
 
-* support for QQmlTimer and QUnifiedTimer
+* support for QQmlTimer [DONE] and QUnifiedTimer
 
 ## Unsorted ideas
 
