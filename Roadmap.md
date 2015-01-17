@@ -20,6 +20,7 @@
 * Use the preload injector by default on Mac for Qt >= 5.4.
 * Fix probe ABI detection on Mac bundles.
 * Fix asserts caused by icon loading in QCoreApplication-only targets.
+* Fix crash when target deletes a signal sender in a slot.
 
 ### GammaRay 2.2.0 - October 2014
 
