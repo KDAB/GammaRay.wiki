@@ -10,7 +10,7 @@ The probe is loaded into the target application, so attaching a debugger at runt
 
 There's an environment variable GAMMARAY_GDB, when set to 1 it attaches gdb and stops the target from within the injector.
 
-There's also variables for doing the same with Valgrind, see processinjector.cpp.
+There's also variables for doing the same with Valgrind, see processinjector.cpp (2.2 or older), or starting from 2.3 an environment variable for a generic wrapper command for the target (GAMMARAY_TARGET_WRAPPER).
 
 ### Windows
 
