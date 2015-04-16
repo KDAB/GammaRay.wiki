@@ -2,11 +2,15 @@
 
 To get started, just contact us by one of the official [contact streams](https://github.com/KDAB/GammaRay/wiki/Contact) (mailing lists, IRC) or just start by filing pull requests here on Github. We'll review them as soon as we can!
 
+## Copyright Assignment
+
+Contributions will be happily accepted, but substantial contributions will require a signed Copyright Assignment Agreement. Contact info@kdab.com for more information.
+
 ## If you find what looks like a bug
 
 1. Search the mailing list to see if anyone else had the same issue.
 2. Check the GitHub issue tracker (http://github.com/KDAB/GammaRay/issues/) to see if anyone else already reported the issue.
-3. If you cant find anything, create an issue with information on how to reproduce it.
+3. If you can't find anything, create an issue with information on how to reproduce it.
 
 ## If you want to contribute an enhancement or a fix
 
