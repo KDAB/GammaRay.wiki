@@ -68,7 +68,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ### Model Browser
 
-* target crashes when selecting a QQmlListModel
+* target crashes when selecting a QQmlListModel [FIXED]
 
 ### Timer Profiler
 
