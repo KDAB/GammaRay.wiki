@@ -28,7 +28,7 @@ The _qt_startup_hook_ function is the entry point in qtcore we try to overwrite 
 
 There are multiple causes for this issue.
 
-#### Preloading fails with -Bsymbolic-function (Qt <= 5.3 only)
+#### Preloading fails with -Bsymbolic-function (Qt <= 5.3)
 
 If your Qt is linked with "-Bsymbolic-function", preloading wont work. If used, references to global functions are bind to the shared object internally. The definition of the function is now fixed and cant be overwritten by preloading. Note that this is different from using -reduce-relocations from Qt's configure command, this will add exceptions for the preloading hooks we (and also e.g. Squish) need.
 
@@ -40,7 +40,7 @@ Affected distros:
 
 If you are affected by this, try the gdb or style injectors instead, using the "-i" command line option.
 
-#### Preloading fails with -reduce-relocations and the gold linker
+#### Preloading fails with -reduce-relocations and the gold linker (Qt <= 5.3)
 
 Similar issue as the one above, but here also the -reduce-relocations flag of Qt's configure is affected. The gold linker does not seem to support adding exceptions to the -Bsymbolic-functions option yet, so the hooks we need in QtCore wont work. (Issue is tracked here: http://sourceware.org/bugzilla/show_bug.cgi?id=13577 [Marked as RESOLVED])
 
