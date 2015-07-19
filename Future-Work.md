@@ -18,8 +18,6 @@ Planned features that are not allocated to a release yet.
 * Show running threads
 * Show running event loops
 * Show pending events
-* Show loaded translators.
-* Add signal/slot tracking?
 * QTimeZone browser
 
 ### Core
