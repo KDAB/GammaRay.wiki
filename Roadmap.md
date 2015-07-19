@@ -2,6 +2,16 @@
 
 ## Release Plan
 
+### GammaRay 2.4.0 - TBD
+
+* Recursive property editor for accessing composite property types.
+* Support for QML attached properties.
+
+### GammaRay 2.3.1 - TBD
+
+* Fix crash in QStyle inspector with Windows Vista style.
+* Improve performance of the translation inspector.
+
 ### GammaRay 2.3.0 - July 2015
 
 * Add QtBluetooth support.
