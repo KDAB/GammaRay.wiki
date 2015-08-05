@@ -9,6 +9,8 @@
 
 ### GammaRay 2.3.1 - TBD
 
+* Support rpath resolution for OSX probe abi detection.
+* Fix crash on widget reparenting.
 * Fix crash in QStyle inspector with Windows Vista style.
 * Improve performance of the translation inspector.
 
