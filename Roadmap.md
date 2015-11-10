@@ -7,7 +7,9 @@
 * Recursive property editor for accessing composite property types.
 * Support for QML attached properties.
 * Server-side object search for considerably speeding up as-you-type searches.
-* QtQuick2 code navigation.
+* Code navigation for QtQuick 2 items and Qt5 debug/warning messages.
+* Support for Qt5 logging categories in the message view.
+* Improved backtrace display for warning/error messages in the message view.
 
 ### GammaRay 2.3.1 - TBD
 
