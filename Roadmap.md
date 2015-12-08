@@ -10,6 +10,13 @@
 * Code navigation for QtQuick 2 items and Qt5 debug/warning messages.
 * Support for Qt5 logging categories in the message view.
 * Improved backtrace display for warning/error messages in the message view.
+* Support ABI detection on PE executables.
+* On-demand population of the font browser for improved performance.
+* Optimized performance of the QtQuick 2 inspector on item change storms.
+* Add support for QtPositioning data types.
+* Add OSX backtrace support in the message handler plug-in.
+* Improved integration of KDSME in the state machine plug-in.
+* Improved QMake compatibility when embedding the GammaRay client into a host application.
 
 ### GammaRay 2.3.1 - TBD
 
