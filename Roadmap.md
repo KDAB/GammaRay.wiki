@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.4.0 - TBD
+### GammaRay 2.4.0 - December 2015
 
 * Recursive property editor for accessing composite property types.
 * Support for QML attached properties.
@@ -17,11 +17,9 @@
 * Add OSX backtrace support in the message handler plug-in.
 * Improved integration of KDSME in the state machine plug-in.
 * Improved QMake compatibility when embedding the GammaRay client into a host application.
-
-### GammaRay 2.3.1 - TBD
-
+* Fix object construction/destruction reordering issue in multi-threaded targets.
 * Fix QQ2 preview of QQuickWidget content.
-* Support rpath resolution for OSX probe abi detection.
+* Support rpath resolution for OSX probe ABI detection.
 * Fix crash on widget reparenting.
 * Fix crash in QStyle inspector with Windows Vista style.
 * Improve performance of the translation inspector.
