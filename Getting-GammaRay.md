@@ -19,7 +19,7 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 
 The following libraries enable additional features when found on your system at compile time:
 * librt (Linux only), enables the timer profiler
-* [KDSME](https://gihub.com/KDAB/KDStateMachineEditor) for runtime QStateMachine visualization
+* [KDSME](https://github.com/KDAB/KDStateMachineEditor) for runtime QStateMachine visualization
 
 The following libraries enable some rarely needed esoteric features when found at compile time:
 * KDE4 or KF5 KCoreAddons, enables the KJob tracker plug-in
