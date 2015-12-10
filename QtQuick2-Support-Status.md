@@ -21,7 +21,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
 
 ### Item tree inspector
 
-* Display QML source file if available
+* Display QML source file if available [DONE]
   * synchronize scene selector with selecting element in source code text edit
 * scene selector [DONE]
 * scene model following visual parents [DONE]
