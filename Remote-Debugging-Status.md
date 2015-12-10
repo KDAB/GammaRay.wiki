@@ -39,7 +39,7 @@ Overview on the ongoing work to enable remote debugging with GammaRay.
 
 ### Connections
 * core/ui split [DONE]
-* was using a proxy detacher optimization before, still needed considering the remote model (un)monitoring feature?
+* was using a proxy detacher optimization before, still needed considering the remote model (un)monitoring feature? [DONE]
 
 ### Fonts
 * font preview needs to be rendered on the server side [DONE]
