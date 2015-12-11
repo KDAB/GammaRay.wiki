@@ -2,6 +2,10 @@
 
 ## Release Plan
 
+### GammaRay 2.5.0 - April 2016
+
+* Removed non-KDSME fallback QSM visualizer.
+
 ### GammaRay 2.4.0 - December 2015
 
 * Recursive property editor for accessing composite property types.
