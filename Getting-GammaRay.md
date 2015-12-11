@@ -27,6 +27,8 @@ The following libraries enable some rarely needed esoteric features when found a
 The following runtime dependencies are recommended:
 * gdb or lldb, enables runtime attaching to already running targets (Linux/Mac only)
 
+For using GammaRay on an embedded device, also see [Cross-compiling GammaRay](https://github.com/KDAB/GammaRay/wiki/Cross-compiling-GammaRay).
+
 ### Building
 
 Easiest way to get the source is cloning the Git repository:
