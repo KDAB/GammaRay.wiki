@@ -10,6 +10,8 @@ There are build receipts for some popular embedded Linux build systems that simp
 
 ## Yocto
 
+gammaray_git.bb:
+
     SUMMARY = "GammaRay Qt introspection probe"
     HOMEPAGE = "http://www.kdab.com/gammaray"
     
@@ -45,4 +47,28 @@ The lines you probably want to adjust are:
 
 ## Buildroot
 
-TODO
+Config.in:
+
+    config BR2_PACKAGE_GAMMARAY
+            bool "gammaray"
+            depends on BR2_PACKAGE_QT5
+            help
+              GammaRay Qt introspection probe.
+
+gammaray.mk:
+
+    GAMMARAY_VERSION = 139e003174f48b0c883fc6c200ef2efb7467bff1
+    GAMMARAY_SITE = git://github.com/KDAB/GammaRay.git
+    GAMMARAY_INSTALL_STAGING = NO
+    GAMMARAY_INSTALL_TARGET = YES
+    GAMMARAY_LICENSE = GPLv2
+    GAMMARAY_LICENSE_FILES = LICENSE
+    GAMMARAY_DEPENDENCIES = qt5base
+
+    GAMMARAY_CONF_OPTS += -DGAMMARAY_BUILD_UI=OFF
+    
+    $(eval $(cmake-package))
+
+The lines you probably want to adjust are:
+* GAMMARAY_VERSION: to use newer versions
+* GAMMARAY_DEPENDENCIES: to select the Qt modules you are using, in order to enable all relevant GammaRay features
