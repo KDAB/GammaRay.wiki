@@ -4,6 +4,7 @@
 
 ### GammaRay 2.5.0 - April 2016
 
+* Added paint analyzer for QQuickPaintedItems.
 * Removed non-KDSME fallback QSM visualizer.
 
 ### GammaRay 2.4.0 - December 2015
