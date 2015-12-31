@@ -5,7 +5,12 @@
 ### GammaRay 2.5.0 - April 2016
 
 * Added paint analyzer for QQuickPaintedItems.
-* Added item picking in QtQuick preview.
+* Added element picking in QtQuick and widget remote view.
+* Added input redirection to the widget remote view.
+* Improved measuring tool in QtQuick remote view, and added measuring support to widget and paint analyzer views.
+* Added zoom support to the widget remote view.
+* Widget remote view now always shows the selected window, not only the selected widget.
+* Fix widget remote view overloading slow targets.
 * Removed non-KDSME fallback QSM visualizer.
 
 ### GammaRay 2.4.0 - December 2015
