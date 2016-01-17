@@ -11,7 +11,15 @@
 * Added zoom support to the widget remote view.
 * Widget remote view now always shows the selected window, not only the selected widget.
 * Fix widget remote view overloading slow targets.
+* Added support for QQuickWidget.
+* Fix SHM resource leaks on UNIX-like systems when target crashes on startup.
 * Removed non-KDSME fallback QSM visualizer.
+
+### GammaRay 2.4.1 - TBD
+
+* Fix exponential resource leak in recursive property editor.
+* Fix QtQuick item tree view readability with dark color schemes.
+* Fix rendering glitch in QtQuick item tree view.
 
 ### GammaRay 2.4.0 - December 2015
 
