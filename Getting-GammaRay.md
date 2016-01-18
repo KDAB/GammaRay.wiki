@@ -6,6 +6,14 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 
 * [OpenSuse, Fedora, Debian, Ubuntu](http://download.opensuse.org/repositories/isv:/KDAB/)
 
+## Build Recipes for Source-Based Distributions
+
+There are ready made build recipes for a number of source-based distributions, those are usually easier to use than building GammaRay manually.
+
+* Homebrew: https://github.com/KDAB/homebrew-tap
+* Yocto: see https://github.com/KDAB/GammaRay/wiki/Cross-compiling-GammaRay
+* Buildroot: see https://github.com/KDAB/GammaRay/wiki/Cross-compiling-GammaRay
+
 ## Building From Source
 
 ### Requirements for compiling and using it:
@@ -37,7 +45,7 @@ Easiest way to get the source is cloning the Git repository:
 
 A ZIP download is also available:
 
-* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.3.0>
+* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.4.0>
 * Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
 * Past Releases: <https://github.com/KDAB/GammaRay/tags>
 
