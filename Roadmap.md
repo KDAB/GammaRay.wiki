@@ -12,6 +12,7 @@
 * Widget remote view now always shows the selected window, not only the selected widget.
 * Fix widget remote view overloading slow targets.
 * Added support for QQuickWidget.
+* Added instance counts to meta object browser.
 * Fix SHM resource leaks on UNIX-like systems when target crashes on startup.
 * Removed non-KDSME fallback QSM visualizer.
 
