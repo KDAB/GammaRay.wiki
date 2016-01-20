@@ -41,7 +41,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
   * Use icons at anchors border to visualize anchor type
   * Visualize margins [DONE]
   * Specially mark items that have hardcoded x and y positions instead of using anchors
-* item picking
+* item picking [DONE]
 * mouse/key/touch event forwarding for remote control [DONE]
 
 ### Scene graph inspector
