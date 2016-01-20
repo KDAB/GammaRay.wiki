@@ -20,6 +20,8 @@
 * Fix exponential resource leak in recursive property editor.
 * Fix QtQuick item tree view readability with dark color schemes.
 * Fix rendering glitch in QtQuick item tree view.
+* Fix selection not working on item picking if the corresponding tree model branch wasn't loaded yet.
+* Improve QtQuick element picking on item views.
 
 ### GammaRay 2.4.0 - December 2015
 
