@@ -13,8 +13,15 @@
 * Fix widget remote view overloading slow targets.
 * Added support for QQuickWidget.
 * Added instance counts to meta object browser.
+* Improved object navigation allowing to select which tool to go to if multiple apply.
+* Added edit support for QMatrix4x4, QVector[2,3,4]D, QQaternion and QTransform in the property editor.
+* Added basic type support for Qt3D.
 * Fix SHM resource leaks on UNIX-like systems when target crashes on startup.
 * Removed non-KDSME fallback QSM visualizer.
+* Fix QNX 6.6 build.
+* Fix LLDB injector on OSX.
+* Added IPv6 support for client/probe communication.
+* Fixed depth-limiting in the state machine debugger.
 
 ### GammaRay 2.4.1 - TBD
 
@@ -23,6 +30,9 @@
 * Fix rendering glitch in QtQuick item tree view.
 * Fix selection not working on item picking if the corresponding tree model branch wasn't loaded yet.
 * Improve QtQuick element picking on item views.
+* Improve runtime attaching on Windows.
+* Fix current state configuration not being updated in state machine debugger.
+* Workaround QtDesigner >= 5.6 incompatibility with CMake 2.8.12.
 
 ### GammaRay 2.4.0 - December 2015
 
