@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.5.0 - April 2016
+### GammaRay 2.5.0 - TBD 2016
 
 * Added paint analyzer for QQuickPaintedItems.
 * Added element picking in QtQuick and widget remote view.
@@ -14,6 +14,7 @@
 * Added support for QQuickWidget.
 * Added instance counts to meta object browser.
 * Improved object navigation allowing to select which tool to go to if multiple apply.
+* Support in more plug-ins for object navigation.
 * Added edit support for QMatrix4x4, QVector[2,3,4]D, QQaternion and QTransform in the property editor.
 * Added basic type support for Qt3D.
 * Fix SHM resource leaks on UNIX-like systems when target crashes on startup.
@@ -22,8 +23,10 @@
 * Fix LLDB injector on OSX.
 * Added IPv6 support for client/probe communication.
 * Fixed depth-limiting in the state machine debugger.
+* Support non-QObject objects as composite types in the property editor.
+* Added QPainter analyzer for individual QGraphicsItems.
 
-### GammaRay 2.4.1 - TBD
+### GammaRay 2.4.1 - TBD 2016
 
 * Fix exponential resource leak in recursive property editor.
 * Fix QtQuick item tree view readability with dark color schemes.
@@ -33,6 +36,8 @@
 * Improve runtime attaching on Windows.
 * Fix current state configuration not being updated in state machine debugger.
 * Workaround QtDesigner >= 5.6 incompatibility with CMake 2.8.12.
+* Fix crash when encountering non-serializable types inside a associative iterable variant.
+* Fix setting properties on multi-inheriting types.
 
 ### GammaRay 2.4.0 - December 2015
 
