@@ -4,6 +4,12 @@ Before filing a issue, please go through the following simple steps to narrow do
 
 Due to the nature of GammaRay it can happen that something in GammaRay interferes with your application, the more complex a target application gets the more likely this becomes. GammaRay tries to be as little intrusive as possible, but sometimes target applications do things we did not anticipate, resulting in failure to launch or attach GammaRay. The following steps help to distinguish this case from local setup issues.
 
+## Make sure GammaRay probe ABI and target ABI match
+
+GammaRay injects a DLL into the target process (the so-called probe), and therefor that DLL must match the ABI of the target process. The ABI is dependent on architecture (relevant on mixed 32/64 bit systems), Qt version, compiler version, and debug/release mode (Windows only).
+
+If GammaRay refuses to launch/attach to a target due to mismatching probe ABI, it is quite likely you have built GammaRay in a different configuration than your target. The graphical launcher will show you a list of GammaRay probes and their ABIs, and it will show the detected ABI of processes in the attach tab in their tooltips.
+
 ## Try a different/simpler target application
 
 Simple Qt examples work well for this, the tools that come with Qt (Assistant, Designer, etc) are also known to work well. QtCreator works too (although it doesn't exactly qualify as simple), unless you have the GammaRay integration plug-in installed (GammaRay cannot inspect processes using GammaRay libraries themselves). The GammaRay source code also contains a number of simple test targets you can use for this.
