@@ -4,33 +4,35 @@ Before filing a issue, please go through the following simple steps to narrow do
 
 Due to the nature of GammaRay it can happen that something in GammaRay interferes with your application, the more complex a target application gets the more likely this becomes. GammaRay tries to be as little intrusive as possible, but sometimes target applications do things we did not anticipate, resulting in failure to launch or attach GammaRay. The following steps help to distinguish this case from local setup issues.
 
-(1) Try a different/simpler target application
+## Try a different/simpler target application
 
 Simple Qt examples work well for this, the tools that come with Qt (Assistant, Designer, etc) are also known to work well. QtCreator works too (although it doesn't exactly qualify as simple), unless you have the GammaRay integration plug-in installed (GammaRay cannot inspect processes using GammaRay libraries themselves). The GammaRay source code also contains a number of simple test targets you can use for this.
 
 If any of these work, your setup is correct and you might have a target application that is incompatible with GammaRay. The following steps further narrow this down.
 
-(2) Try launching the target with GammaRay rather than attaching to it
+## Try launching the target with GammaRay rather than attaching to it
 
 Launching (and thus injecting GammaRay right from the start) is much more robust on most platforms, and produces higher quality results. You can do this both with the graphical launcher or the command line interface.
 
 If launching works but attaching fails, this at least gives you a workaround for now. If you are on an platform other than Windows, check the "Self Test" tab in the graphical launcher, at least one of the gdb and lldb injectors should be passing their tests.
 
-(3) Try a different injector
+## Try a different injector
 
 GammaRay supports different ways of getting into the target process, depending on the operating system. By default, the method producing the highest quality results (ie. "seeing" the most objects) and achieving the best performance is used. However, these tend to also be the most fragile ones, as they rely on specific behavior of the dynamic linker. It's therefore useful to try with one of the much more robust fallbacks, such as the "style" injector. This can only be done with the command line interface though, not the graphical launcher, using the "-i style" argument.
 
-(4) Check for known problems on your platform here: [Known Issues](https://github.com/KDAB/GammaRay/wiki/Known-Issues)
+## Check for known problems on your platform
+
+See [Known Issues](https://github.com/KDAB/GammaRay/wiki/Known-Issues).
 
 # What to do if GammaRay doesn't build?
 
 We run a continuous integration system for a large number of Qt version/platform combinations, but due its very platform specific code and its use of internal/unstable Qt API, it is possible you might run into build errors. Please look through the following simple steps to ensure it's not a local setup issue, before reporting the build error.
 
-(1) Make sure you have the minimum required versions of all dependencies
+## Make sure you have the minimum required versions of all dependencies
 
 See [Building From Source](https://github.com/KDAB/GammaRay/wiki/Getting-GammaRay).
 
-(2) Update GammaRay
+## Update GammaRay
 
 Make sure you have the latest version (master, or latest stable branch), the problem might have been fixed already.
 
