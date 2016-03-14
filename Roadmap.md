@@ -26,7 +26,7 @@
 * Support non-QObject objects as composite types in the property editor.
 * Added QPainter analyzer for individual QGraphicsItems.
 
-### GammaRay 2.4.1 - TBD 2016
+### GammaRay 2.4.1 - March 2016
 
 * Fix exponential resource leak in recursive property editor.
 * Fix QtQuick item tree view readability with dark color schemes.
