@@ -79,14 +79,12 @@ GammaRay fails to work when build for 32bit systems on Mac. No workaround is cur
 
 ## Windows
 
+### GammaRay not working in release mode (Qt < 5.4)
+
+You either have to use debug builds of Qt, or use a different injection method ("style" should work, requires the use of the command line interface though). This got fixed in Qt 5.4.
+
 ### Attaching not always working
 
-GammaRay fails to attach to some applications. We are investigating in this issue. Please try the startup method, with passing the application to GammaRay in command line.
+GammaRay fails to attach to some applications.
 
-Fixed in version 1.1.
-
-### MSVC 64bit release mode not supported by DLL injector
-
-Release builds with MSVC on 64bit Windows will fail to attach or start with the DLL injector (not implemented/tested yet). The style injector should work though (start with "-i style" command line option).
-
-Fixed in version 1.1.
+Update to at least GammaRay 2.4.1 which contains the last set of improvements for this. If it still doesn't work, try launching your target with GammaRay, rather than attaching at runtime.
