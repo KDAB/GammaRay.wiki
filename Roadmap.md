@@ -14,7 +14,7 @@
 * Added support for QQuickWidget.
 * Added instance counts to meta object browser.
 * Improved object navigation allowing to select which tool to go to if multiple apply.
-* Support in more plug-ins for object navigation.
+* Support for object navigation in more plug-ins.
 * Added edit support for QMatrix4x4, QVector[2,3,4]D, QQaternion and QTransform in the property editor.
 * Added basic type support for Qt3D.
 * Fix SHM resource leaks on UNIX-like systems when target crashes on startup.
@@ -25,6 +25,8 @@
 * Fixed depth-limiting in the state machine debugger.
 * Support non-QObject objects as composite types in the property editor.
 * Added QPainter analyzer for individual QGraphicsItems.
+* Added source navigation to declaration location for QML items.
+* Added the ability to browser and configure logging categories.
 
 ### GammaRay 2.4.1 - March 2016
 
