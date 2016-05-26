@@ -62,3 +62,17 @@ Planned features that are not allocated to a release yet.
 #### QtQuick 2
 
 * See [QtQuick2 page](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
+
+#### Qt Network
+
+* Chart of QNetworkRequests / replies like the browser developer tools
+  * See for example https://blogs.kde.org/2010/05/01/qnetworkaccessmanager-proxy-classes
+  * Display timing info etc.
+
+* Hook to force ignoring ssl errors to allow use of MITM proxies such as Burp suite for debugging purposes
+
+* Display the SSL backend in use and version details
+
+* Access to the cookie jar
+
+* Access to QSslConfiguration
