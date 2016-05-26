@@ -27,6 +27,10 @@
 * Added QPainter analyzer for individual QGraphicsItems.
 * Added source navigation to declaration location for QML items.
 * Added the ability to browser and configure logging categories.
+* Added support for browsing QML context properties.
+* Fix crash on nested QVariant/QJSValue structures.
+* Improved injector self-tests to detect the Yama security extension blocking injection.
+* Added source navigation to QRC data.
 
 ### GammaRay 2.4.1 - March 2016
 
