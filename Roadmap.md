@@ -31,6 +31,15 @@
 * Fix crash on nested QVariant/QJSValue structures.
 * Improved injector self-tests to detect the Yama security extension blocking injection.
 * Added source navigation to QRC data.
+* Support more image formats in the resource browser.
+* Save and restore window and tool layouts.
+* Improved display in the model inspector for empty data.
+* Support block layout elements in the text document inspector (Qt >= 5.5).
+* Support inspection of QQmlScriptString properties and callable QJSValues.
+* Fix MSVC2015 runtime detection.
+* Fix various runtime attaching issues.
+* Fix display of multi-line string values in the property editor.
+* Initial support for namespaced Qt.
 
 ### GammaRay 2.4.1 - March 2016
 
