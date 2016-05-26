@@ -6,18 +6,14 @@ Planned features that are not allocated to a release yet.
 
 * Mac bundle injector
 * Static "injector"
-* Pintool based injector
-* Injectors using different Qt plug-in systems (a11y, QPA)
 * Injector auto-detector in the launcher to find the best available one
 
 #### General
 
-* Show smart pointer refcounts?
 * Show filesystem watchers?
-* Show locale information. or application information.
 * Show running threads
 * Show running event loops
-* Show pending events
+* Show pending events, trace event sources for backtraces on deferred deletion or cross-thread invocations.
 * QTimeZone browser
 
 ### Core
@@ -27,7 +23,6 @@ Planned features that are not allocated to a release yet.
     * modeltest issues
     * nested layout margins
     * dangling QStates
-* Allow to overwrite/reset message handler
 
 ### Tools
 
@@ -53,11 +48,10 @@ Planned features that are not allocated to a release yet.
 
 * Show signal/slot connections, and possibly also how often they are used
 
-#### Statistical elements
+#### Meta Objects
 
-* Eg. number of created objects of a certain type, number of send signals/events, timer frequencies, etc, mostly interesting for QML where there are no good high-level profiling tools yet.
-
-* ...
+* Support dynamic meta objects, especially for the creation statistics.
+* Show alive object counts, not just total creation counts.
 
 #### QtQuick 2
 
@@ -72,3 +66,25 @@ Planned features that are not allocated to a release yet.
 * Display the SSL backend in use and version details
 * Access to the cookie jar
 * Access to QSslConfiguration
+* List all devices and their properties
+
+#### QSettings
+
+* QSettings browser
+
+#### QtWayland
+
+* branch exists, pending integration of Wayland introspection patches
+
+#### Qt3D
+
+* scene graph view with remote view
+* frame graph view with access to intermediate rendering results and assembled render view commands
+* geometry inspector
+* material inspector
+* display input aspect configuration
+* access to backend structures
+
+#### State Machines
+
+* support for the new backend of QtSCXML
