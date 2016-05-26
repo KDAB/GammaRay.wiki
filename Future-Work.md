@@ -23,6 +23,8 @@ Planned features that are not allocated to a release yet.
     * modeltest issues
     * nested layout margins
     * dangling QStates
+* C++ object origin tracing.
+* Infrastructure for per-target settings.
 
 ### Tools
 
@@ -56,6 +58,7 @@ Planned features that are not allocated to a release yet.
 #### QtQuick 2
 
 * See [QtQuick2 page](https://github.com/KDAB/GammaRay/wiki/QtQuick2-Support-Status)
+* Binding visualization.
 
 #### Qt Network
 
@@ -78,7 +81,7 @@ Planned features that are not allocated to a release yet.
 
 #### Qt3D
 
-* scene graph view with remote view
+* scene graph view with remote view and entity picking support.
 * frame graph view with access to intermediate rendering results and assembled render view commands
 * geometry inspector
 * material inspector
