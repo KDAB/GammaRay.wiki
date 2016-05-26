@@ -15,6 +15,7 @@ Planned features that are not allocated to a release yet.
 * Show running event loops
 * Show pending events, trace event sources for backtraces on deferred deletion or cross-thread invocations.
 * QTimeZone browser
+* "static GammaRay", ie allow access to tools that merely introspect your Qt installation rather than a specific target from a stand-alone tool (fonts, locales, etc).
 
 ### Core
 
@@ -91,3 +92,7 @@ Planned features that are not allocated to a release yet.
 #### State Machines
 
 * support for the new backend of QtSCXML
+
+#### QtPositioning
+
+* manual override of the GPS position, with support for track replay
