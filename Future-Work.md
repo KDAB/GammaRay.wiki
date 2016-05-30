@@ -68,9 +68,8 @@ Planned features that are not allocated to a release yet.
   * Display timing info etc.
 * Hook to force ignoring ssl errors to allow use of MITM proxies such as Burp suite for debugging purposes
 * Display the SSL backend in use and version details
-* Access to the cookie jar
+* Cookie jar editor.
 * Access to QSslConfiguration
-* List all devices and their properties
 
 #### QSettings
 
