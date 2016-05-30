@@ -40,6 +40,8 @@
 * Fix various runtime attaching issues.
 * Fix display of multi-line string values in the property editor.
 * Initial support for namespaced Qt.
+* Add network interface browser.
+* Add cookie jar browser.
 
 ### GammaRay 2.4.1 - March 2016
 
