@@ -42,6 +42,8 @@
 * Initial support for namespaced Qt.
 * Add network interface browser.
 * Add cookie jar browser.
+* Add recursive access to nested value type properties (read-only).
+* Add access to SSL cipher and certificate information for QSslSocket.
 
 ### GammaRay 2.4.1 - March 2016
 
