@@ -30,6 +30,7 @@ Planned features that are not allocated to a release yet.
 #### Event Trace
 
 * global event filter, user selectable event type, dump all data contained in the corresponding event, and where it's addressed to
+* same as above, but for native events
 * trace propagation chain through items/widgets
 * show running event loops and their backlog
 * trace event sources to enable backtraces on deferred deletion or cross-thread invocations
