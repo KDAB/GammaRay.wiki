@@ -12,8 +12,6 @@ Planned features that are not allocated to a release yet.
 
 * Show filesystem watchers?
 * Show running threads
-* Show running event loops
-* Show pending events, trace event sources for backtraces on deferred deletion or cross-thread invocations.
 * QTimeZone browser
 * "static GammaRay", ie allow access to tools that merely introspect your Qt installation rather than a specific target from a stand-alone tool (fonts, locales, etc).
 
@@ -28,6 +26,13 @@ Planned features that are not allocated to a release yet.
 * Infrastructure for per-target settings.
 
 ### Tools
+
+#### Event Trace
+
+* global event filter, user selectable event type, dump all data contained in the corresponding event, and where it's addressed to
+* trace propagation chain through items/widgets
+* show running event loops and their backlog
+* trace event sources to enable backtraces on deferred deletion or cross-thread invocations
 
 #### Model/View
 
