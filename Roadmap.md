@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.5.0 - TBD 2016
+### GammaRay 2.5.0 - July 2016
 
 * Added paint analyzer for QQuickPaintedItems.
 * Added element picking in QtQuick and widget remote view.
