@@ -17,6 +17,7 @@
 * Support for object navigation in more plug-ins.
 * Added edit support for QMatrix4x4, QVector[2,3,4]D, QQaternion and QTransform in the property editor.
 * Added basic type support for Qt3D.
+* Added Qt3D scene graph and frame graph inspector (Qt >= 5.7).
 * Fix SHM resource leaks on UNIX-like systems when target crashes on startup.
 * Removed non-KDSME fallback QSM visualizer.
 * Fix QNX 6.6 build.
