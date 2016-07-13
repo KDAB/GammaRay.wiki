@@ -2,6 +2,12 @@
 
 ## Release Plan
 
+### GammaRay 2.5.1 - TBD 2016
+
+* Fix build of external plugins when using a non-standard GammaRay install prefix.
+* Fix tool selector showing empty entries with Qt4.
+* Fix widget layout overlay been shown incorrectly on floating dock widgets.
+
 ### GammaRay 2.5.0 - July 2016
 
 * Added paint analyzer for QQuickPaintedItems.
