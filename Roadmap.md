@@ -8,6 +8,7 @@
 * Fix race when receiving probe settings.
 * Fix tool selector showing empty entries with Qt4.
 * Fix widget layout overlay been shown incorrectly on floating dock widgets.
+* Fix tool navigation context menu showing internal ids rather than tool names.
 
 ### GammaRay 2.5.0 - July 2016
 
