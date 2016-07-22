@@ -9,6 +9,8 @@
 * Fix tool selector showing empty entries with Qt4.
 * Fix widget layout overlay been shown incorrectly on floating dock widgets.
 * Fix tool navigation context menu showing internal ids rather than tool names.
+* Fix crash when target closes the connection first.
+* Extended user manual content.
 
 ### GammaRay 2.5.0 - July 2016
 
