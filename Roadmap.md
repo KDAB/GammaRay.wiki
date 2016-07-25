@@ -19,6 +19,7 @@
 * Fix tool navigation context menu showing internal ids rather than tool names.
 * Fix crash when target closes the connection first.
 * Extended user manual content.
+* Fix codec browser showing random values when changing selection.
 
 ### GammaRay 2.5.0 - July 2016
 
