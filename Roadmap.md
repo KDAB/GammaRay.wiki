@@ -2,6 +2,14 @@
 
 ## Release Plan
 
+### GammaRay 2.6.0 - TBD 2016
+
+* Reworked tool view handling, enabling deeper IDE integration of individual tools.
+* Merged model and selection model inspector.
+* Fixed crash when quickly changing selection in model inspector.
+* Add QMetaObject validation, identifying common problems with signal/slot declarations.
+* Support object navigation to and from the model inspector.
+
 ### GammaRay 2.5.1 - TBD 2016
 
 * Fix build of external plugins when using a non-standard GammaRay install prefix.
