@@ -10,7 +10,7 @@
 * Add QMetaObject validation, identifying common problems with signal/slot declarations.
 * Support object navigation to and from the model inspector.
 
-### GammaRay 2.5.1 - TBD 2016
+### GammaRay 2.5.1 - 27 July 2016
 
 * Fix build of external plugins when using a non-standard GammaRay install prefix.
 * Fix race when receiving probe settings.
