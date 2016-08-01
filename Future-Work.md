@@ -38,7 +38,6 @@ Planned features that are not allocated to a release yet.
 #### Model/View
 
 * Runtime attachable model test
-* Show selection models properly
 * Integration of Steve's proxy model tests and model test recorder
 
 #### Style Inspector
