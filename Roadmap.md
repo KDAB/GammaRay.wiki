@@ -8,7 +8,13 @@
 * Merged model and selection model inspector.
 * Fixed crash when quickly changing selection in model inspector.
 * Add QMetaObject validation, identifying common problems with signal/slot declarations.
-* Support object navigation to and from the model inspector.
+* Support object navigation to and from the model and text document inspectors.
+* Visualize model selections.
+* Allow to inspect model content also for disabled cells.
+* Show model cell flags in model inspector.
+* Fix sorting in object method view.
+* Fix handling of source model changes for proxy and selection models.
+* Add in-app picking for selection models and actions.
 
 ### GammaRay 2.5.1 - 27 July 2016
 
