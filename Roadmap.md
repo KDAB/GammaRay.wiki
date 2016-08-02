@@ -16,6 +16,10 @@
 * Fix handling of source model changes for proxy and selection models.
 * Add in-app picking for selection models and actions.
 
+### GammaRay 2.5.2 - TBD
+
+* Fix crash when encountering an empty translation context.
+
 ### GammaRay 2.5.1 - 27 July 2016
 
 * Fix build of external plugins when using a non-standard GammaRay install prefix.
