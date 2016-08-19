@@ -16,6 +16,17 @@
 * Fix handling of source model changes for proxy and selection models.
 * Add in-app picking for selection models and actions.
 * Extended the user manual with example problems diagnosed with GammaRay.
+* Allow to rescan the meta type database.
+* Add object navigation from the meta type view to the meta object browser.
+* Show registered comparison and stream operators in the meta type browser.
+* Add object navigation support to the action and timer inspectors.
+* Visualize enabled state in the action inspector too.
+* Support editing of nested properties of value types.
+* Fix various enum/flag display issues in the property view.
+* Fix AArch64 detection on ELF platforms.
+* Support ABI detection on systems without ldd.
+* Add Wayland compositor inspector.
+* Add advanced element picking mode for widget and Qt Quick inspectors.
 
 ### GammaRay 2.5.2 - TBD
 
