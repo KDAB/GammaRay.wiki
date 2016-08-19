@@ -22,6 +22,7 @@
 * Fix crash when encountering an empty translation context.
 * Extend user manual content.
 * Fix a number of memory leaks.
+* Fix crash when selecting a dangling top-level layout in the widget inspector.
 
 ### GammaRay 2.5.1 - 27 July 2016
 
