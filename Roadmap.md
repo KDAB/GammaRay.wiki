@@ -2,6 +2,10 @@
 
 ## Release Plan
 
+### GammaRay 2.7.0 - TBD 2016
+
+* Improved enum and flag editor in the property view.
+
 ### GammaRay 2.6.0 - August 2016
 
 * Reworked tool view handling, enabling deeper IDE integration of individual tools.
