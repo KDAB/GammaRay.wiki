@@ -5,6 +5,7 @@
 ### GammaRay 2.7.0 - TBD 2016
 
 * Improved enum and flag editor in the property view.
+* Add style hint view to style inspector.
 
 ### GammaRay 2.6.0 - August 2016
 
@@ -35,6 +36,10 @@
 * Extend user manual content.
 * Fix a number of memory leaks.
 * Fix crash when selecting a dangling top-level layout in the widget inspector.
+* Fix missing standard icon types in style inspector for some Qt versions.
+* Fix table layout in style inspector.
+* Fix invalid memory access in palette model.
+
 
 ### GammaRay 2.5.1 - 27 July 2016
 
