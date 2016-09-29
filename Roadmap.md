@@ -9,7 +9,7 @@
 * Fix runtime QSG visualization mode switching for newer Qt versions.
 * Initial support for statically compiling GammaRay into a target.
 
-### GammaRay 2.6.0 - August 2016
+### GammaRay 2.6.0 - September 2016
 
 * Reworked tool view handling, enabling deeper IDE integration of individual tools.
 * Merged model and selection model inspector.
