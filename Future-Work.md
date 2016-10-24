@@ -100,3 +100,7 @@ Planned features that are not allocated to a release yet.
 #### QtPositioning
 
 * manual override of the GPS position, with support for track replay
+
+#### QPrinter
+
+* can we capture the paint commands on a QPrinter for display in the paint analyzer somehow?
