@@ -2,12 +2,34 @@
 
 ## Release Plan
 
-### GammaRay 2.7.0 - TBD 2016
+### GammaRay 2.7.0 - TBD 2017
 
 * Improved enum and flag editor in the property view.
 * Add style hint view to style inspector.
 * Fix runtime QSG visualization mode switching for newer Qt versions.
 * Initial support for statically compiling GammaRay into a target.
+* Support for QtWayland 5.8.
+* Add object navigation for the translation inspector.
+* Automatically rescan meta types to captures types registered later.
+* Add support for targets using ASAN to the preload injector.
+* Improved Wayland log and timeline view.
+* Add object navigation for Wayland clients.
+* Show alive object statistics in the meta object browser.
+* Add Qt3D geometry inspector.
+* Allow to hide inactive tools.
+* Fix handling of partially out-of-view QQuickItems in the QQ2 inspector.
+* Improve error handling in the GDB injector.
+* Fix QML support not being activated when attaching to a QtQuick application at runtime.
+* Fix widget layout overlay for nested QLayouts.
+* Fix crash on client disconnect.
+* Syntax highlighting and code folding for textual content if KF5::SyntaxHighlighting is available.
+* Add 3D widget layout visualization.
+* Allow to hide non-visible elements in the full-depth picking dialog.
+
+### GammaRay 2.6.1 - TBD 2016
+
+* Fixed Wayland compositor plugin failing to build with Qt 5.8.
+* Improved user manual.
 
 ### GammaRay 2.6.0 - September 2016
 
