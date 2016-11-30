@@ -25,6 +25,7 @@
 * Syntax highlighting and code folding for textual content if KF5::SyntaxHighlighting is available.
 * Add 3D widget layout visualization.
 * Allow to hide non-visible elements in the full-depth picking dialog.
+* Add QtIvi inspection tool.
 
 ### GammaRay 2.6.1 - TBD 2016
 
