@@ -25,6 +25,10 @@
 * Add 3D widget layout visualization.
 * Allow to hide non-visible elements in the full-depth picking dialog.
 * Add QtIvi inspection tool.
+* Fix QSG geometry inspector not showing geometry correctly on first selection.
+* Build both release and debug probes by default when using MSVC.
+* Add more editor defaults for code navigation on Linux.
+* Add QtSCXML support to the state machine debugger (Qt >= 5.8 only).
 
 ### GammaRay 2.6.1 - TBD 2016
 
