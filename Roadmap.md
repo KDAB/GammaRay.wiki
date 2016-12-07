@@ -11,7 +11,6 @@
 * Support for QtWayland 5.8.
 * Add object navigation for the translation inspector.
 * Automatically rescan meta types to captures types registered later.
-* Add support for targets using ASAN to the preload injector.
 * Improved Wayland log and timeline view.
 * Add object navigation for Wayland clients.
 * Show alive object statistics in the meta object browser.
@@ -29,8 +28,11 @@
 
 ### GammaRay 2.6.1 - TBD 2016
 
+* Add support for targets using ASAN to the preload injector.
 * Fixed Wayland compositor plugin failing to build with Qt 5.8.
+* Fixed ABI detection on Windows mis-detecting the target architecture.
 * Improved user manual.
+* Various tool management fixes for QtCreator 4.2 integration.
 
 ### GammaRay 2.6.0 - September 2016
 
