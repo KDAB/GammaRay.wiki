@@ -80,15 +80,10 @@ Planned features that are not allocated to a release yet.
 
 * QSettings browser
 
-#### QtWayland
-
-* branch exists, pending integration of Wayland introspection patches
-
 #### Qt3D
 
 * scene graph view with remote view and entity picking support.
 * frame graph view with access to intermediate rendering results and assembled render view commands
-* geometry inspector
 * material inspector
 * display input aspect configuration
 * access to backend structures
