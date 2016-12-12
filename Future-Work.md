@@ -93,10 +93,6 @@ Planned features that are not allocated to a release yet.
 * display input aspect configuration
 * access to backend structures
 
-#### State Machines
-
-* support for the new backend of QtSCXML
-
 #### QtPositioning
 
 * manual override of the GPS position, with support for track replay
