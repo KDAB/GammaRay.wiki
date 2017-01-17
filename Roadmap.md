@@ -29,8 +29,11 @@
 * Build both release and debug probes by default when using MSVC.
 * Add more editor defaults for code navigation on Linux.
 * Add QtSCXML support to the state machine debugger (Qt >= 5.8 only).
+* Show QtQuick overlays also in the target application.
+* Avoid leaking GammaRay translated strings into the translation inspector.
+* Fix launching targets on macOS >= 10.9.
 
-### GammaRay 2.6.1 - TBD 2016
+### GammaRay 2.6.1 - December 2016
 
 * Add support for targets using ASAN to the preload injector.
 * Fixed Wayland compositor plugin failing to build with Qt 5.8.
