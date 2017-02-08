@@ -19,7 +19,7 @@ There are ready made build recipes for a number of source-based distributions, t
 ### Requirements for compiling and using it:
 
 * Qt (obviously)
-   * Supported: 4.8, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7
+   * Supported: 4.8, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8
    * Previously supported (likely to work with older GammaRay versions, or some extra #ifdefs): 4.7, 5.0, 5.1
    * Having a developer build of Qt (with private headers available) will enable more features
 * CMake >= 2.8.12
@@ -31,6 +31,7 @@ The following libraries enable additional features when found on your system at 
 
 The following libraries enable some rarely needed esoteric features when found at compile time:
 * KDE4 or KF5 KCoreAddons, enables the KJob tracker plug-in
+* KF5SyntaxHighlighting, enables syntax highlighting in the code editor
 
 The following runtime dependencies are recommended:
 * gdb or lldb, enables runtime attaching to already running targets (Linux/Mac only)
