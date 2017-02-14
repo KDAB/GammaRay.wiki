@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.7.0 - TBD 2017
+### GammaRay 2.7.0 - February 2017
 
 * Improved enum and flag editor in the property view.
 * Add style hint view to style inspector.
