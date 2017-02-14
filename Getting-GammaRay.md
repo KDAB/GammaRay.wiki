@@ -22,7 +22,7 @@ There are ready made build recipes for a number of source-based distributions, t
    * Supported: 4.8, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8
    * Previously supported (likely to work with older GammaRay versions, or some extra #ifdefs): 4.7, 5.0, 5.1
    * Having a developer build of Qt (with private headers available) will enable more features
-* CMake >= 2.8.12
+* CMake >= 2.8.12,  CMake 3.1.0 (for MSVC)
 * GCC >= 4.6 or MSVC >= 2010 or Clang >= 3.1, ie. a compiler supporting some basic C++11 features.
 
 The following libraries enable additional features when found on your system at compile time:
@@ -46,7 +46,7 @@ Easiest way to get the source is cloning the Git repository:
 
 A ZIP download is also available:
 
-* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.6.0>
+* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.7.0>
 * Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
 * Past Releases: <https://github.com/KDAB/GammaRay/tags>
 
