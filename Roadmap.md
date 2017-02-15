@@ -2,6 +2,14 @@
 
 ## Release Plan
 
+### GammaRay 2.8.0 - ~Summer 2017
+
+* Fix possible deadlock in WinDLL injector.
+
+### GammaRay 2.7.1 - TBD 2017
+
+* 
+
 ### GammaRay 2.7.0 - February 2017
 
 * Improved enum and flag editor in the property view.
@@ -32,6 +40,7 @@
 * Show QtQuick overlays also in the target application.
 * Avoid leaking GammaRay translated strings into the translation inspector.
 * Fix launching targets on macOS >= 10.9.
+* Make QtQuick inspector more tolerant towards unusual target code.
 
 ### GammaRay 2.6.1 - December 2016
 
