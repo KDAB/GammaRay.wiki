@@ -25,7 +25,7 @@ That's not the end though, GammaRay is designed to be extendable for additional 
 
 * [Website](http://www.kdab.com/gammaray)
 * [Getting GammaRay](https://github.com/KDAB/GammaRay/wiki/Getting-GammaRay)
-* [Usage](https://github.com/KDAB/GammaRay/wiki/Usage)
+* [User Manual](https://docs.kdab.com/gammaray-manual/)
 * [Known Issues](https://github.com/KDAB/GammaRay/wiki/Known-Issues)
 * [Injection Methods](https://github.com/KDAB/GammaRay/wiki/Injectors)
 * [Contact](https://github.com/KDAB/GammaRay/wiki/Contact)
