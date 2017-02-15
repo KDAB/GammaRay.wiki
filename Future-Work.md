@@ -5,7 +5,6 @@ Planned features that are not allocated to a release yet.
 ### Injectors
 
 * Mac bundle injector
-* Static "injector"
 * Injector auto-detector in the launcher to find the best available one
 
 #### General
@@ -14,6 +13,7 @@ Planned features that are not allocated to a release yet.
 * Show running threads
 * QTimeZone browser
 * "static GammaRay", ie allow access to tools that merely introspect your Qt installation rather than a specific target from a stand-alone tool (fonts, locales, etc).
+* generalized remote file system browser replacing the QRC browser, to e.g. also cover Android asset: VFS
 
 ### Core
 
@@ -23,7 +23,6 @@ Planned features that are not allocated to a release yet.
     * nested layout margins
     * dangling QStates
 * C++ object origin tracing.
-* Infrastructure for per-target settings.
 
 ### Tools
 
@@ -59,7 +58,6 @@ Planned features that are not allocated to a release yet.
 #### Meta Objects
 
 * Support dynamic meta objects, especially for the creation statistics.
-* Show alive object counts, not just total creation counts.
 
 #### QtQuick 2
 
