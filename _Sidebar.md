@@ -1,0 +1,1 @@
+* [User Manual](https://docs.kdab.com/gammaray-manual/)
