@@ -19,8 +19,8 @@ There are ready made build recipes for a number of source-based distributions, t
 ### Requirements for compiling and using it:
 
 * Qt (obviously)
-   * Supported: 4.8, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8
-   * Previously supported (likely to work with older GammaRay versions, or some extra #ifdefs): 4.7, 5.0, 5.1
+   * Supported: 4.8, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8
+   * Previously supported (likely to work with older GammaRay versions, or some extra #ifdefs): 4.7, 5.0, 5.1, 5.2
    * Having a developer build of Qt (with private headers available) will enable more features
 * CMake >= 2.8.12,  CMake 3.1.0 (for MSVC)
 * GCC >= 4.6 or MSVC >= 2010 or Clang >= 3.1, ie. a compiler supporting some basic C++11 features.
