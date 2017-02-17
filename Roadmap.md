@@ -8,7 +8,7 @@
 
 ### GammaRay 2.7.1 - TBD 2017
 
-* 
+* Fix launching/attaching to targets not having GammaRay in their DLL search path on Windows.
 
 ### GammaRay 2.7.0 - February 2017
 
