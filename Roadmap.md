@@ -5,10 +5,17 @@
 ### GammaRay 2.8.0 - ~Summer 2017
 
 * Fix possible deadlock in WinDLL injector.
+* Add code navigation for C++-created objects (Linux-only, requires a debug build).
+* Add legend for the QtQuick inspector overlay.
+* Add QtQuickControls2 layout support in the QtQuick inspector.
+* Add layouting grid overlay to the QtQuick inspector.
 
 ### GammaRay 2.7.1 - TBD 2017
 
 * Fix launching/attaching to targets not having GammaRay in their DLL search path on Windows.
+* Improved diagnostics for injector failures.
+* Also find additional probes installed inside the Qt installation itself.
+* Fix crash in QtQuick inspector.
 
 ### GammaRay 2.7.0 - February 2017
 
