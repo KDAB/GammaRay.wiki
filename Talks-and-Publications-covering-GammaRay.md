@@ -1,9 +1,9 @@
 # Talks and Publications covering GammaRay
 
 ## Talks
-
-* Volker Krause, "GammaRay - Taking a deep look into your Qt application", Qt World Summit 2016, San Francisco, US [slides](https://www.kdab.com/~volker/devdays/2016/QtWS2016_GammaRay.pdf), [video] (https://www.youtube.com/watch?v=rRB0fvLlezs)
-* Volker Krause, "GammaRay - Taking a deep look into your Qt application", QtCon 2016, Berlin, Germany [slides](https://conf.qtcon.org/system/attachments/133/original/QtCon2016_GammaRay.pdf), [video] (http://files.kde.org/akademy/2016/364_gammaray.mp4)
+* Shantanu Tushar, "Debugging QtQuick Apps", conf.kde.in 2017, Guwahati, Assam, India
+* Volker Krause, "GammaRay - Taking a deep look into your Qt application", Qt World Summit 2016, San Francisco, US [slides](https://www.kdab.com/~volker/devdays/2016/QtWS2016_GammaRay.pdf), [video](https://www.youtube.com/watch?v=rRB0fvLlezs)
+* Volker Krause, "GammaRay - Taking a deep look into your Qt application", QtCon 2016, Berlin, Germany [slides](https://conf.qtcon.org/system/attachments/133/original/QtCon2016_GammaRay.pdf), [video](http://files.kde.org/akademy/2016/364_gammaray.mp4)
 * Volker Krause, "QtQuick2 Debugging With GammaRay", Qt Developer Days 2014, San Francisco, US [slides](http://www.kdab.com/~volker/devdays/2014/QtDevDays2014US-QQ2-debugging-with-GammaRay.pdf)
 * Volker Krause, "QtQuick2 Debugging With GammaRay", Qt Developer Days 2014, Berlin, Germany [slides](http://www.kdab.com/~volker/devdays/2014/QtDevDays2014-QQ2-debugging-with-GammaRay.pdf), [video](https://www.youtube.com/watch?v=whLf2P0x_Ww&index=11&list=PL6CJYn40gN6hdFsBkBTDkWSJwZTX93QfY)
 * Volker Krause, "Domain Specific Debugging Tools", Qt Developer Days 2012, Berlin, Germany [slides](http://www.kdab.com/~volker/devdays/2012/QtDD2012-DomainSpecificDebuggingTools.pdf), [video](http://qt-project.org/videos/watch/domain-specific-debugging-tools)
