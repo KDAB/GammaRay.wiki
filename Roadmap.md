@@ -9,6 +9,9 @@
 * Add legend for the QtQuick inspector overlay.
 * Add QtQuickControls2 layout support in the QtQuick inspector.
 * Add layouting grid overlay to the QtQuick inspector.
+* Support QtIvi features using regular properties too.
+* Improved QtQuick2 remote view performance.
+* Basic support for the QtQuick2 software renderer.
 
 ### GammaRay 2.7.1 - TBD 2017
 
