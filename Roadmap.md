@@ -12,6 +12,16 @@
 * Support QtIvi features using regular properties too.
 * Improved QtQuick2 remote view performance.
 * Basic support for the QtQuick2 software renderer.
+* Add support for non-QtIviProperty properties in QtIvi modules.
+* Add QtQuick Control 2 tracing support.
+* Improved lifetime tracking of dynamic meta objects.
+* Fix alive instance counts not updating correcting in the meta object browser.
+* Add instance count statistics for QML-defined types in the meta object browser.
+* Fix crash when debugging dynamically created QtSCXML state machines.
+* Improved object navigation to the QtIvi inspector.
+* Improved icon visuals with light/dark color schemes.
+* Add QTimeZone database browser to the locale inspector.
+* Allow to specify a working directory in the graphical launcher.
 
 ### GammaRay 2.7.1 - TBD 2017
 
