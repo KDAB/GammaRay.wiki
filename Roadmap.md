@@ -22,6 +22,10 @@
 * Improved icon visuals with light/dark color schemes.
 * Add QTimeZone database browser to the locale inspector.
 * Allow to specify a working directory in the graphical launcher.
+* Fix rendering corruption caused by runtime switching of QSG render modes.
+* Dynamically negotiate QDataStream serialization format, fixes corruption of large QDateTime values.
+* Fix QSG scene graph expansion on item picking.
+* Expand user manual to cover object inspection views.
 
 ### GammaRay 2.7.1 - TBD 2017
 
