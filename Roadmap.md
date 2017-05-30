@@ -9,10 +9,9 @@
 * Add legend for the QtQuick inspector overlay.
 * Add QtQuickControls2 layout support in the QtQuick inspector.
 * Add layouting grid overlay to the QtQuick inspector.
-* Support QtIvi features using regular properties too.
+* Add support for non-QtIviProperty properties in QtIvi modules.
 * Improved QtQuick2 remote view performance.
 * Basic support for the QtQuick2 software renderer.
-* Add support for non-QtIviProperty properties in QtIvi modules.
 * Add QtQuick Control 2 tracing support.
 * Improved lifetime tracking of dynamic meta objects.
 * Fix alive instance counts not updating correcting in the meta object browser.
@@ -26,6 +25,9 @@
 * Dynamically negotiate QDataStream serialization format, fixes corruption of large QDateTime values.
 * Fix QSG scene graph expansion on item picking.
 * Expand user manual to cover object inspection views.
+* Improved network auto-discovery if target device has multiple interfaces.
+* More robust ABI detection for Yocto-based cross-compilation to x86 and aarch64 platforms.
+* Add support for QtIvi 5.10 property overrides.
 
 ### GammaRay 2.7.1 - TBD 2017
 
