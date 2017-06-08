@@ -2,7 +2,15 @@
 
 ## Release Plan
 
-### GammaRay 2.8.0 - ~Summer 2017
+### GammaRay 2.9.0 - ~end of 2017
+
+*
+
+### GammaRay 2.8.1 - TBD 2017
+
+*
+
+### GammaRay 2.8.0 - June 2017
 
 * Fix possible deadlock in WinDLL injector.
 * Add code navigation for C++-created objects (Linux-only, requires a debug build).
@@ -28,6 +36,7 @@
 * Improved network auto-discovery if target device has multiple interfaces.
 * More robust ABI detection for Yocto-based cross-compilation to x86 and aarch64 platforms.
 * Add support for QtIvi 5.10 property overrides.
+* Add support for LLDB 4.0.
 * Fix launching/attaching to targets not having GammaRay in their DLL search path on Windows.
 * Improved diagnostics for injector failures.
 * Also find additional probes installed inside the Qt installation itself.
