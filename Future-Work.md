@@ -11,7 +11,6 @@ Planned features that are not allocated to a release yet.
 
 * Show filesystem watchers?
 * Show running threads
-* QTimeZone browser
 * "static GammaRay", ie allow access to tools that merely introspect your Qt installation rather than a specific target from a stand-alone tool (fonts, locales, etc).
 * generalized remote file system browser replacing the QRC browser, to e.g. also cover Android asset: VFS
 
@@ -54,10 +53,6 @@ Planned features that are not allocated to a release yet.
 #### Object Visualization
 
 * Show signal/slot connections, and possibly also how often they are used
-
-#### Meta Objects
-
-* Support dynamic meta objects, especially for the creation statistics.
 
 #### QtQuick 2
 
