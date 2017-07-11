@@ -6,11 +6,18 @@
 
 * Improve Qt Quick Controls 2 tracer coloring.
 * Fix issues with QSG diagnostic render modes in combination with QQuickWidget.
+* Improve input validation in the connect dialog.
+* Fix Qt Quick remote view on targets without GL_BGRA support.
+* Add texture and texture atlas inspection for QSGMaterial using objects.
+* Only read and send the actually visible screen content in the Qt Quick remote view.
+* Support dynamic shaders in the QSGMaterial shader view.
+* Show vertex and fragment uniforms for shader effects in the QSGMaterial tab.
 
 ### GammaRay 2.8.1 - TBD 2017
 
 * Fix compilation with interestingly packaged qmllint on Ubuntu.
 * Fix error handling in LLDB injector when LLDB scripting support is not available.
+* Fix tree view corruption when searching.
 
 ### GammaRay 2.8.0 - June 2017
 
