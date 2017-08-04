@@ -12,12 +12,21 @@
 * Only read and send the actually visible screen content in the Qt Quick remote view.
 * Support dynamic shaders in the QSGMaterial shader view.
 * Show vertex and fragment uniforms for shader effects in the QSGMaterial tab.
+* Fix crashes during changing/restoring QSG diagnostic render modes.
+* Batch row/column count requests for better remote model performance.
+* Drop support for CMake 2.8, at least 3.0 is required now.
+* Improved performance in the Qt Quick inspector.
+* Add support for QSGRenderNode.
 
 ### GammaRay 2.8.1 - TBD 2017
 
 * Fix compilation with interestingly packaged qmllint on Ubuntu.
 * Fix error handling in LLDB injector when LLDB scripting support is not available.
 * Fix tree view corruption when searching.
+* Fix linking with backward-cpp in BFD mode using a static libbdf.
+* Fix assert when launching a Windows target using a Qt debug build.
+* Fix crash during attaching on Windows.
+* Fix build with MSVC2010 and Qt4.8.
 
 ### GammaRay 2.8.0 - June 2017
 
