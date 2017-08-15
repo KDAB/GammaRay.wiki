@@ -17,6 +17,12 @@
 * Drop support for CMake 2.8, at least 3.0 is required now.
 * Improved performance in the Qt Quick inspector.
 * Add support for QSGRenderNode.
+* Consider compiler version as part of the probe ABI on Windows.
+* Fix multithreading issues in the timer inspector.
+* Add search line to timer inspector.
+* Add screenshot support in Qt Quick inspector.
+* Improve item picking support in Qt Quick inspector.
+* Add texture waste indicator to texture inspection tab.
 
 ### GammaRay 2.8.1 - TBD 2017
 
@@ -27,6 +33,8 @@
 * Fix assert when launching a Windows target using a Qt debug build.
 * Fix crash during attaching on Windows.
 * Fix build with MSVC2010 and Qt4.8.
+* Fix attach dialog not seeing 32bit processes on 64bit Windows systems.
+* Add support for Qt 5.9.2.
 
 ### GammaRay 2.8.0 - June 2017
 
