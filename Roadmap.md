@@ -27,7 +27,7 @@
 * Add object navigation and source navigation to the timer inspector.
 * Add support for cross-architecture injection on Windows.
 
-### GammaRay 2.8.1 - TBD 2017
+### GammaRay 2.8.1 - September 2017
 
 * Fix compilation with interestingly packaged qmllint on Ubuntu.
 * Fix error handling in LLDB injector when LLDB scripting support is not available.
