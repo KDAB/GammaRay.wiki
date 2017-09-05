@@ -23,6 +23,9 @@
 * Add screenshot support in Qt Quick inspector.
 * Improve item picking support in Qt Quick inspector.
 * Add texture waste indicator to texture inspection tab.
+* Add color picker for remote views.
+* Add object navigation and source navigation to the timer inspector.
+* Add support for cross-architecture injection on Windows.
 
 ### GammaRay 2.8.1 - TBD 2017
 
