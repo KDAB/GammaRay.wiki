@@ -5,4 +5,4 @@
 * [Website](http://www.kdab.com/gammaray)
 * [Contact](https://github.com/KDAB/GammaRay/wiki/Contact)
 
-![GammaRay Logo](https://docs.kdab.com/gammaray-manual/latest/style/gammaray-logo-2546.png)
+![GammaRay Logo](https://docs.kdab.com/gammaray-manual/latest/style/gammaray-logo-256.png)
