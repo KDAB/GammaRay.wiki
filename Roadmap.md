@@ -26,6 +26,10 @@
 * Add color picker for remote views.
 * Add object navigation and source navigation to the timer inspector.
 * Add support for cross-architecture injection on Windows.
+* Add support for editing enum/flag properties not registered with the Qt meta object system.
+* Add network configuration view.
+* Improved indication that a target process in inspected by GammaRay.
+* Add widget tab focus chain visualization.
 
 ### GammaRay 2.8.1 - September 2017
 
