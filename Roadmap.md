@@ -30,6 +30,9 @@
 * Add network configuration view.
 * Improved indication that a target process in inspected by GammaRay.
 * Add widget tab focus chain visualization.
+* Fix re-attaching to a target application on Windows.
+* Add QML binding inspector (requires Qt 5.10 or newer).
+* Add support for QtWebEngine to the web inspector tool.
 
 ### GammaRay 2.8.1 - September 2017
 
