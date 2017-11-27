@@ -33,6 +33,8 @@
 * Fix re-attaching to a target application on Windows.
 * Add QML binding inspector (requires Qt 5.10 or newer).
 * Add support for QtWebEngine to the web inspector tool.
+* Improved argument inspection in the QPainter analyzer.
+* Support paint analysis with the Qt Quick software renderer (requires Qt 5.9.3 or newer).
 
 ### GammaRay 2.8.1 - September 2017
 
