@@ -28,7 +28,7 @@
 * Add support for cross-architecture injection on Windows.
 * Add support for editing enum/flag properties not registered with the Qt meta object system.
 * Add network configuration view.
-* Improved indication that a target process in inspected by GammaRay.
+* Improved indication that a target process is being inspected by GammaRay.
 * Add widget tab focus chain visualization.
 * Fix re-attaching to a target application on Windows.
 * Add QML binding inspector (requires Qt 5.10 or newer).
