@@ -22,7 +22,7 @@ There are ready made build recipes for a number of source-based distributions, t
    * Supported: 4.8, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9
    * Previously supported (likely to work with older GammaRay versions, or some extra #ifdefs): 5.0, 5.1, 5.2
    * Make sure to have private Qt headers installed. That is automatically the case when using the Qt SDK or a self-compiled Qt, but some Linux distributions ship them in separate packages (e.g. qtX5-private-dev on Ubuntu).
-* CMake >= 2.8.12,  CMake 3.1.0 (for MSVC)
+* CMake >= 3.0,  CMake 3.1.0 (for MSVC)
 * GCC >= 4.8 or MSVC >= 2010 or Clang >= 3.1, ie. a compiler supporting some basic C++11 features.
 
 The following libraries enable additional features when found on your system at compile time:
