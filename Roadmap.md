@@ -35,6 +35,16 @@
 * Add support for QtWebEngine to the web inspector tool.
 * Improved argument inspection in the QPainter analyzer.
 * Support paint analysis with the Qt Quick software renderer (requires Qt 5.9.3 or newer).
+* Improved Qt Quick anchor property display.
+* Fix property editing of gadget value types.
+* Fix interaction issues in string type property editor.
+* Add action to slow down Qt Quick animation timers.
+* Add support for visualizing clip areas in the Qt Quick sofware renderer.
+* Clear Qt Quick target overlay on GammaRay client disconnect.
+* Add automatic down-cast support to GammaRay metatype system.
+* Add QObject creation stack trace view.
+* Add source code navigation to the message browser stack trace view.
+* Add stack trace view for painter operations in the paint analyzer view.
 
 ### GammaRay 2.8.1 - September 2017
 
