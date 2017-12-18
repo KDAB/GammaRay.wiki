@@ -45,6 +45,9 @@
 * Add QObject creation stack trace view.
 * Add source code navigation to the message browser stack trace view.
 * Add stack trace view for painter operations in the paint analyzer view.
+* Fix rpath support in probe ABI detection on macOS.
+* Fix user manual access on macOS.
+* Add profiling support to the paint analyzer.
 
 ### GammaRay 2.8.1 - September 2017
 
