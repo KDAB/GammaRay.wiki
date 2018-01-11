@@ -33,11 +33,14 @@ ok
 
 ### Locales
 * creates an object that is visible in object tree [FIXED]
-* does not yet support: list separators, quotation, standaloneDayName/standaloneMonthName
+* does not yet support: 
+   * list separators
+   * quotation
+   * standaloneDayName/standaloneMonthName [DONE]
 * column resizing is based on header content rather than cell content [FIXED]
 
 ### Messages
-not yet tested
+works
 
 ### Meta Objects
 * shows some internal GammaRay types
@@ -74,7 +77,7 @@ seems fine
 seems fine
 
 ### Style
-display works, editing not tested yet
+works
 
 ### Text Codecs
 seems fine
@@ -86,7 +89,7 @@ seems fine
 * processing time not available [FIXED]
 * max processing time not always set to "N/A" [FIXED]
 * total wakeup count is 0 for repeated singleshot timers (see trafficlight example)
-* columns are too narrow
+* columns are too narrow [FIXED]
 * triggers an assert in Qt when encountering a QTimer from a different thread [WORKED AROUND]
 
 ### Web Inspector
