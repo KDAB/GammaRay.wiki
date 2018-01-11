@@ -29,7 +29,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
      * mark out-of-view items?
      * type icons as in the widget model [PARTIAL]
 * Animation debugger
-  * slow down animations with QUnifiedTimer::instance()->setSlowModeEnabled() and setSlowdownFactor()
+  * slow down animations with QUnifiedTimer::instance()->setSlowModeEnabled() and setSlowdownFactor() [DONE]
   * Manually trigger animations
 * visualize states and transitions (separate property tab with QSM-like visualization)
 
@@ -51,7 +51,7 @@ This page is used to track the status of support for QtQuick2 throughout GammaRa
   * show material shaders [DONE]
   * show attribute data [DONE]
     * allow to specify attribute semantics (color, coordinate, etc)
-  * show material textures
+  * show material textures [DONE]
 * Transform node:
   * display QMatrix4x4 [DONE]
 
