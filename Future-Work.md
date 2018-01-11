@@ -21,7 +21,6 @@ Planned features that are not allocated to a release yet.
     * modeltest issues
     * nested layout margins
     * dangling QStates
-* C++ object origin tracing.
 
 ### Tools
 
