@@ -48,6 +48,13 @@
 * Fix rpath support in probe ABI detection on macOS.
 * Fix user manual access on macOS.
 * Add profiling support to the paint analyzer.
+* Use relative RPATHs on Linux, to make installations fully relocatable.
+* Add mouse wheel zoom in the Qt 3D geometry inspector.
+* Improve performance of the Qt Quick scene graph model.
+* Improve editing of boolean properties.
+* Add diagnostic shading modes to the Qt 3D geometry inspector.
+* Support vertex picking in the Qt 3D geometry inspector.
+* Support Qt 3D painted textures in the paint analyzer.
 
 ### GammaRay 2.8.1 - September 2017
 
