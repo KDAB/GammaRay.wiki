@@ -56,6 +56,16 @@
 * Support vertex picking in the Qt 3D geometry inspector.
 * Support Qt 3D painted textures in the paint analyzer.
 
+### GammaRay 2.8.2 - February 2018
+
+* Fix high-dpi icon installation.
+* Fix documentation build with spaces in the path.
+* Fix build of the QtIvi inspector with Qt 5.10.
+* Fix detection of libdl.
+* Fix incomplete installation of multi-probe builds on second make install run.
+* Fix build issues in some Windows and cross-compilation setups.
+* Fix widget export action plugin loading on Windows.
+
 ### GammaRay 2.8.1 - September 2017
 
 * Fix compilation with interestingly packaged qmllint on Ubuntu.
