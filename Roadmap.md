@@ -55,6 +55,10 @@
 * Add diagnostic shading modes to the Qt 3D geometry inspector.
 * Support vertex picking in the Qt 3D geometry inspector.
 * Support Qt 3D painted textures in the paint analyzer.
+* Fix Qt 3D buffer decoding for tightly packed attributes.
+* Fix server-side decoration state going out-of-sync in the Qt Quick inspector.
+* Fix crash when validating dynamic meta objects.
+* Fix support of namespaced and semi-qualified enums/flags.
 
 ### GammaRay 2.8.2 - February 2018
 
