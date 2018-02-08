@@ -46,7 +46,7 @@ Easiest way to get the source is cloning the Git repository:
 
 A ZIP download is also available:
 
-* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.8.2>
+* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.9.0>
 * Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
 * Past Releases: <https://github.com/KDAB/GammaRay/tags>
 
