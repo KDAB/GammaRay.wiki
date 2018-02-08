@@ -2,6 +2,8 @@
 
 ## Release Plan
 
+### GammaRay 2.10.0 - ~Summer 2018
+
 ### GammaRay 2.9.0 - February 2018
 
 * Improve Qt Quick Controls 2 tracer coloring.
