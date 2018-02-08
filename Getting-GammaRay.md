@@ -19,7 +19,7 @@ There are ready made build recipes for a number of source-based distributions, t
 ### Requirements for compiling and using it:
 
 * Qt (obviously)
-   * Supported: 4.8, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9
+   * Supported: 4.8, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.10
    * Previously supported (likely to work with older GammaRay versions, or some extra #ifdefs): 5.0, 5.1, 5.2
    * Make sure to have private Qt headers installed. That is automatically the case when using the Qt SDK or a self-compiled Qt, but some Linux distributions ship them in separate packages (e.g. qtX5-private-dev on Ubuntu).
 * CMake >= 3.0,  CMake 3.1.0 (for MSVC)
@@ -46,7 +46,7 @@ Easiest way to get the source is cloning the Git repository:
 
 A ZIP download is also available:
 
-* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.8.1>
+* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.8.2>
 * Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
 * Past Releases: <https://github.com/KDAB/GammaRay/tags>
 
