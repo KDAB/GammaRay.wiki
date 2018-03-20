@@ -4,11 +4,17 @@
 
 ### GammaRay 2.10.0 - ~Summer 2018
 
+* Increase CMake requirement to version 3.1 on all platforms.
+* Add object navigation to the paint analyzer.
+
 ### GammaRay 2.9.1 - TBD 2018
 
 * Fix crash in in-process mode with networking disabled.
 * Fix compilation with Qt 5.12.
 * Update Android toolchain file.
+* Allow to disable QtScript dependency.
+* Fix crash on zero-sized paint operations.
+* Fix plugin deployment on Android.
 
 ### GammaRay 2.9.0 - February 2018
 
