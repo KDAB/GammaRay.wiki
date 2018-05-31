@@ -1,6 +1,7 @@
 # Talks and Publications covering GammaRay
 
 ## Talks
+* Giuseppe D'Angelo, "Introduction to GammaRay", QtDay 2018, Firenze, Italy [abstract](https://2018.qtday.it/talks/introduction_to_gammaray_2018-05-23/)
 * Volker Krause, "Taking a deeper look into your Qt application", Qt  World Summit 2017, Berlin, Germany [slides](http://www.kdab.com/~volker/devdays/2017/QtWS2017_GammaRay.pdf), [video](https://www.youtube.com/watch?v=-WNkPSW9CO4)
 * Shantanu Tushar, "Debugging QtQuick Apps", conf.kde.in 2017, Guwahati, Assam, India
 * Volker Krause, "GammaRay - Taking a deep look into your Qt application", Qt World Summit 2016, San Francisco, US [slides](https://www.kdab.com/~volker/devdays/2016/QtWS2016_GammaRay.pdf), [video](https://www.youtube.com/watch?v=rRB0fvLlezs)
