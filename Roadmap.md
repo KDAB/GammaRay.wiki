@@ -6,6 +6,13 @@
 
 * Increase CMake requirement to version 3.1 on all platforms.
 * Add object navigation to the paint analyzer.
+* Reduce network load by moving more property model features to the client side.
+* Port object hierarchy visualizer plugin to Qt 5.
+* Add new system information plugin, which supersedes the standard paths plugin.
+* Use application palette rather than style palette in the style inspector.
+* Improve gdb injector performance.
+* Reduce performance impact of the widget paint analyzer in Windows debug builds.
+* Improve Qt Quick item picking in case of zero-sized parent elements.
 
 ### GammaRay 2.9.1 - TBD 2018
 
@@ -15,6 +22,7 @@
 * Allow to disable QtScript dependency.
 * Fix crash on zero-sized paint operations.
 * Fix plugin deployment on Android.
+* Fix crash in Qt Quick inspector when encountering invalid bounding rects.
 
 ### GammaRay 2.9.0 - February 2018
 
