@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.10.0 - ~Summer 2018
+### GammaRay 2.10.0 -TBD 2018
 
 * Increase CMake requirement to version 3.1 on all platforms.
 * Add object navigation to the paint analyzer.
@@ -13,6 +13,7 @@
 * Improve gdb injector performance.
 * Reduce performance impact of the widget paint analyzer in Windows debug builds.
 * Improve Qt Quick item picking in case of zero-sized parent elements.
+* Provide access to QAbstractItemModel role name mapping.
 
 ### GammaRay 2.9.1 - TBD 2018
 
@@ -23,6 +24,7 @@
 * Fix crash on zero-sized paint operations.
 * Fix plugin deployment on Android.
 * Fix crash in Qt Quick inspector when encountering invalid bounding rects.
+* Fix activating the Qt3D plugin when attaching to a Qt3D application at runtime.
 
 ### GammaRay 2.9.0 - February 2018
 
