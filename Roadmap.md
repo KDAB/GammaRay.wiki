@@ -14,6 +14,9 @@
 * Reduce performance impact of the widget paint analyzer in Windows debug builds.
 * Improve Qt Quick item picking in case of zero-sized parent elements.
 * Provide access to QAbstractItemModel role name mapping.
+* Add QtPositioning plugin allowing to monitor and simulate geo localization.
+* Add NMEA geo localization playback.
+* Add support for generic functor property accessors.
 
 ### GammaRay 2.9.1 - TBD 2018
 
