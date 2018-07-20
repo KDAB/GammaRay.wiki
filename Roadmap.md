@@ -28,6 +28,7 @@
 * Fix plugin deployment on Android.
 * Fix crash in Qt Quick inspector when encountering invalid bounding rects.
 * Fix activating the Qt3D plugin when attaching to a Qt3D application at runtime.
+* Fix out of bounds framebuffer read in the Qt Quick remote view for some non-integer scaling factors.
 
 ### GammaRay 2.9.0 - February 2018
 
