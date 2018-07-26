@@ -6,6 +6,14 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 
 * [OpenSuse, Fedora, Debian, Ubuntu](http://download.opensuse.org/repositories/isv:/KDAB/)
 
+Example install script for Ubuntu-18.04 (and Linux Mint Tara)
+```
+repo=https://download.opensuse.org/repositories/isv:/KDAB/xUbuntu_18.04
+echo "deb $repo/ /" | sudo tee -a /etc/apt/sources.list.d/obs.list
+wget -O - $repo/Release.key | sudo apt-key add -
+sudo apt install gammaray
+```
+
 ## Build Recipes for Source-Based Distributions
 
 There are ready made build recipes for a number of source-based distributions, those are usually easier to use than building GammaRay manually.
