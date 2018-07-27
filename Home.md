@@ -8,7 +8,7 @@ GammaRay should not be missing in any Qt developer's toolbox. GammaRay is availa
 
 
 
-There are a several other QObject introspection tools available, and of course the usual browsing of object properties, signals, slots and connections is also available in GammaRay, just like in-line displaying of widget boundaries and layouts. However, it real strength comes into play when looking at some of the more complex frameworks provided by Qt.
+There are a several other QObject introspection tools available, and of course the usual browsing of object properties, signals, slots and connections is also available in GammaRay, just like in-line displaying of widget boundaries and layouts. However, its real strength comes into play when looking at some of the more complex frameworks provided by Qt.
 
 When working with QGraphicsView (either directly or via Qt Quick), you'll quickly value having a way to browse the scene graph and the various properties of the individual elements in there. GammaRay assists you in debugging transformation and layouting issues by giving you a second view on the scene graph, that allows free navigation and displays item boundaries, coordinate systems and transformation origins. Most properties can not just be inspected but also modified directly, so you can try out your improvements before even changing a single line of code.
 
