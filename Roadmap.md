@@ -18,7 +18,7 @@
 * Add NMEA geo localization playback.
 * Add support for generic functor property accessors.
 
-### GammaRay 2.9.1 - TBD 2018
+### GammaRay 2.9.1 - August 2018
 
 * Fix crash in in-process mode with networking disabled.
 * Fix compilation with Qt 5.12.
