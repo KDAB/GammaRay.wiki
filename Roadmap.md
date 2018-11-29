@@ -2,7 +2,12 @@
 
 ## Release Plan
 
-### GammaRay 2.10.0 -TBD 2018
+### GammaRay 2.11.0 - TBD 2019
+
+* Drop support for Qt 4 and Qt <= 5.3.
+* Drop support for MSVC 2010 and MSVC 2012, as well as GCC < 4.8.
+
+### GammaRay 2.10.0 - December 2018
 
 * Increase CMake requirement to version 3.1 on all platforms.
 * Add object navigation to the paint analyzer.
@@ -17,6 +22,10 @@
 * Add QtPositioning plugin allowing to monitor and simulate geo localization.
 * Add NMEA geo localization playback.
 * Add support for generic functor property accessors.
+* Add property access for mime data and clipboard types.
+* Add infrastructure to override generic property access, such as Qt Quick anchor properties.
+* Add custom property access for Qt Quick anchors properties to no longer trigger their on-demand creation.
+* Add generic problem reporter infrastructure, and port some existing checks to it.
 
 ### GammaRay 2.9.1 - August 2018
 
