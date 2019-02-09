@@ -11,6 +11,7 @@ Example install script for Ubuntu-18.04 (and Linux Mint Tara)
 repo=https://download.opensuse.org/repositories/isv:/KDAB/xUbuntu_18.04
 echo "deb $repo/ /" | sudo tee -a /etc/apt/sources.list.d/obs.list
 wget -O - $repo/Release.key | sudo apt-key add -
+sudo apt update
 sudo apt install gammaray
 ```
 
