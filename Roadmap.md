@@ -7,6 +7,15 @@
 * Drop support for Qt 4 and Qt <= 5.4.
 * Drop support for MSVC 2010 and MSVC 2012, as well as GCC < 4.8.
 
+### GammaRay 2.10.1 - TBD 2019
+
+* Fix detection of Qt infix builds.
+* Fix QMake integration for Qt 5.12.1.
+* Fix QtQuick inspector crash when reparenting to an unknown destination item.
+* Fix scene graph model going out of sync on moves.
+* Fix inconsistent transient state in QtQuick item model that can corrupt proxy model state.
+* Fix Qt version detection from executing Qt5Core.so on Linux.
+
 ### GammaRay 2.10.0 - December 2018
 
 * Increase CMake requirement to version 3.1 on all platforms.
