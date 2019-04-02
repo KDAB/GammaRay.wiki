@@ -16,8 +16,7 @@ Planned features that are not allocated to a release yet.
 
 ### Core
 
-* Add generic infrastructure for reporting detected problems in a central place, such as:
-    * shortcut conflicts
+* Add more checks to the problem reporter:
     * modeltest issues
     * nested layout margins
     * dangling QStates
@@ -79,6 +78,8 @@ Planned features that are not allocated to a release yet.
 * material inspector
 * display input aspect configuration
 * access to backend structures
+* full scene diagnostic rendering (wireframe, showing cams/lights)
+* manually movable debug camera
 
 #### QtPositioning
 
@@ -87,3 +88,8 @@ Planned features that are not allocated to a release yet.
 #### QPrinter
 
 * can we capture the paint commands on a QPrinter for display in the paint analyzer somehow?
+
+#### State Machines
+
+* Display DSM guard condition states in the QSM debugger
+* Allow to set breakpoints on transitions/state entry
