@@ -6,6 +6,11 @@
 
 * Drop support for Qt 4 and Qt <= 5.4.
 * Drop support for MSVC 2010 and MSVC 2012, as well as GCC < 4.8.
+* Add support for more QtNetwork properties.
+* Add new network operations monitoring tool.
+* Fix inspection of QJson types.
+* Add thread affinity check to the problem reporter.
+* Add new event monitoring tool.
 
 ### GammaRay 2.10.1 - TBD 2019
 
