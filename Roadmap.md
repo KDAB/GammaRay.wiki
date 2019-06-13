@@ -22,7 +22,7 @@
 * Fix Qt version detection for infix builds.
 * Fix Qt version detection from executing Qt5Core.so on Linux.
 * Fix infinite recursion if the target has its own message handler.
-* Adapt to Qt 5.13 changes in signal spy and connection handling.
+* Adapt to Qt 5.14 changes in signal spy and connection handling.
 * Adapt to Qt 5.13 changes in QQmlType and QML attached property handling.
 * Adapt to Qt 5.13 changes in QtIvi.
 * Fix ABI incompatibility with MSVC builds due to QT_STRICT_ITERATOR usage.
