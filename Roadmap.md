@@ -11,6 +11,7 @@
 * Fix inspection of QJson types.
 * Add thread affinity check to the problem reporter.
 * Add new event monitoring tool.
+* Initial forward compatibility with Qt6 build system.
 
 ### GammaRay 2.10.1 - TBD 2019
 
