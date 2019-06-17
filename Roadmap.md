@@ -12,6 +12,7 @@
 * Add thread affinity check to the problem reporter.
 * Add new event monitoring tool.
 * Initial forward compatibility with Qt6 build system.
+* Improved performance of the Qt Quick 2 inspector and the signal monitor.
 
 ### GammaRay 2.10.1 - TBD 2019
 
