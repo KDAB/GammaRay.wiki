@@ -53,6 +53,15 @@ Ubuntu (and probably other distros) have a kernel security feature that disallow
     For more details, see /etc/sysctl.d/10-ptrace.conf
     ptrace: Operation not permitted.
 
+
+... or this:
+
+```
+Potential errors:
+  Error: gdb: Yama security extension is blocking runtime attaching, see /proc/sys/kernel/yama/ptrace_scope
+  ...
+```
+
 In case that happens please read the following resources:
 * http://askubuntu.com/questions/41629/after-upgrade-gdb-wont-attach-to-process
 * https://wiki.ubuntu.com/SecurityTeam/Roadmap/KernelHardening#ptrace_Protection
