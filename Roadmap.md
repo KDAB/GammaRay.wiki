@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 2.11.0 - TBD 2019
+### GammaRay 2.11.0 - July 2019
 
 * Drop support for Qt 4 and Qt <= 5.4.
 * Drop support for MSVC 2010 and MSVC 2012, as well as GCC < 4.8.
