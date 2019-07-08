@@ -2,6 +2,12 @@
 
 ## Release Plan
 
+### GammaRay 2.12.0 - TBD
+
+### GammaRay 2.11.1 - TBD
+
+* Add OpenGL ES2 fallback for the Qt3D geometry inspector.
+
 ### GammaRay 2.11.0 - July 2019
 
 * Drop support for Qt 4 and Qt <= 5.4.
