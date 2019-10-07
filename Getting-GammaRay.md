@@ -8,9 +8,8 @@ Since GammaRay needs to be compiled for exactly the Qt version you are using in 
 
 Example install script for Ubuntu-18.04 (and Linux Mint Tara)
 ```
-repo=https://download.opensuse.org/repositories/isv:/KDAB
-echo "deb $repo//xUbuntu_18.04 /" | sudo tee -a /etc/apt/sources.list.d/obs.list
-wget -O - $repo/public_key | sudo apt-key add -
+echo "deb https://download.opensuse.org/repositories/isv:/KDAB/xUbuntu_18.04 /" | sudo tee -a /etc/apt/sources.list.d/obs.list
+wget -O - https://build.opensuse.org/projects/isv:KDAB/public_key | sudo apt-key add -
 sudo apt update
 sudo apt install gammaray
 ```
