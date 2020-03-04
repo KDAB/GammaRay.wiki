@@ -4,9 +4,26 @@
 
 ### GammaRay 2.12.0 - TBD
 
-### GammaRay 2.11.1 - TBD
+* Support inspection of QSplitter properties.
+* Make probe settings configurable via AndroidManifest.xml.
+* Show more font properties in the font browser, and allow searching for fonts.
+* Show all timezone name variants in the timezone browser.
+
+### GammaRay 2.11.1 - March 2020
 
 * Add OpenGL ES2 fallback for the Qt3D geometry inspector.
+* Fix assert on empty text document selections.
+* Fix side-effects of using the widget layout overlay on a QSplitter.
+* Fix merging of events in the event monitor.
+* Fix event order in the event monitor.
+* Add event propagation detection for QtQuick pointer events.
+* Fix compilation with QT_NO_OPENGL and QT_NO_SSL.
+* Adapt QtQuick software renderer inspector to changes in Qt 5.14.
+* Fix Android support with Qt 5.14.
+* Fix memory leak in event recording when Qt Quick remote view is active.
+* Fix possible crash during probe destruction.
+* Fix crash due to signal spy changes in Qt 5.14.
+* Fix possible crash in the outbound connections view.
 
 ### GammaRay 2.11.0 - July 2019
 
@@ -19,9 +36,6 @@
 * Add new event monitoring tool.
 * Initial forward compatibility with Qt6 build system.
 * Improved performance of the Qt Quick 2 inspector and the signal monitor.
-
-### GammaRay 2.10.1 - TBD 2019
-
 * Fix detection of Qt infix builds.
 * Fix QMake integration for Qt 5.12.1.
 * Fix QtQuick inspector crash when reparenting to an unknown destination item.
