@@ -9,6 +9,13 @@
 * Show more font properties in the font browser, and allow searching for fonts.
 * Show all timezone name variants in the timezone browser.
 
+### GammaRay 2.11.2 - September 2020
+
+* Prefer picking QtQuick items in fully visible parent-child chains.
+* Fix deadlock with Qt 5.15 on high DPI screens.
+* Fix QtQuick detection on older macOS versions.
+* Support for Qt 5.15.
+
 ### GammaRay 2.11.1 - March 2020
 
 * Add OpenGL ES2 fallback for the Qt3D geometry inspector.
