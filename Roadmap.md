@@ -2,8 +2,9 @@
 
 ## Release Plan
 
-### GammaRay 2.12.0 - TBD
+### GammaRay 3.0.0 - TBD
 
+* Support Qt6
 * Support inspection of QSplitter properties.
 * Make probe settings configurable via AndroidManifest.xml.
 * Show more font properties in the font browser, and allow searching for fonts.
