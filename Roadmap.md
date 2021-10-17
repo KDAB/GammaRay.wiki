@@ -9,6 +9,17 @@
 * Show more font properties in the font browser, and allow searching for fonts.
 * Show all timezone name variants in the timezone browser.
 
+### GammaRay 2.11.3 - October 2021
+ * Increase CMake requirement to version 3.4.0 (reflecting reality).
+ * Update 3rdparty/StackWalker.
+ * Update 3rdparty/backward-cpp.
+ * Don't fail self-test for lldb version 10.x.
+ * Support for CMAKE_SYSTEM_PROCESSOR amd64.
+ * Fix crash when editing the margins property of a QtCharts/ChartView.
+ * Fix crash when attaching to an ASAN-enabled application.
+ * Register stream operators for Qt::CaseSensitivity.
+ * Clean some runtime, compile , CMake warnings, etc.
+
 ### GammaRay 2.11.2 - September 2020
 
 * Prefer picking QtQuick items in fully visible parent-child chains.
