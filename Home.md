@@ -1,6 +1,6 @@
 ### GammaRay 2.11.3 (Stable Version)
 
-<a href="https://linkify.me/cQdpBFJ"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/cQdpBFJ">GammaRay for Windows</a>
+<a href="https://linkify.me/mQeroZF"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/mQeroZF">GammaRay for Windows</a>
 
 <a href="https://github.com/KDAB/GammaRay/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/KDAB/GammaRay/releases">GammaRay for Mac</a>
 
