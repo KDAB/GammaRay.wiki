@@ -1,12 +1,4 @@
-### GammaRay 2.11.3 (Stable Version)
-
-<a href="https://linkify.me/mQeroZF"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/mQeroZF">GammaRay for Windows</a>
-
-<a href="https://github.com/KDAB/GammaRay/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/KDAB/GammaRay/releases">GammaRay for Mac</a>
-
-<a href="https://github.com/KDAB/GammaRay/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/KDAB/GammaRay/releases">GammaRay for Linux</a>
-
-
+# GammaRay - Radiograph your Qt Application
 
 When trying to analyze bugs in your application, the debugger is usually the first tool of choice, and rightfully so. Debuggers allow you to follow the program flow and allow you to inspect the state of objects or variables. When using a debugger with proper Qt integration, such as in QtCreator, it will also handle Qt's own data types correctly. However, when dealing with complex frameworks this level of detail might be too low-level. Keeping an overview in a large QGraphicsView scene or following the complex interactions between models and views can quickly become a cumbersome task in a normal debugger.
 
