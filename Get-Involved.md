@@ -4,7 +4,7 @@ To get started, just contact us by one of the official [contact streams](https:/
 
 ## Copyright Assignment
 
-Contributions will be happily accepted, but substantial contributions will require a signed [Copyright Assignment Agreement](https://github.com/KDAB/GammaRay/blob/master/docs/KDAB-CopyrightAssignmentForm.docx?raw=true).  Contact support@kdab.com for more information.
+Contributions will be happily accepted, but substantial contributions will require a signed [Copyright Assignment Agreement](https://github.com/KDAB/GammaRay/blob/master/docs/GammaRay-CopyrightAssignmentForm.pdf?raw=true).  Contact support@kdab.com for more information.
 
 ## If you find what looks like a bug
 
