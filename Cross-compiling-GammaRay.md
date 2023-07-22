@@ -24,27 +24,61 @@ There are build receipts for some popular embedded Linux build systems that simp
 
 ## Yocto
 
-gammaray_git.bb:
+gammaray_git.bb (Qt5):
 
     SUMMARY = "GammaRay Qt introspection probe"
-    HOMEPAGE = "http://www.kdab.com/gammaray"
-    
-    LICENSE = "GPLv2"
-    LIC_FILES_CHKSUM = "file://LICENSE.GPL.txt;md5=2abfe5daa817fd4346b6d55293941415"
-    
+    HOMEPAGE = "https://www.kdab.com/gammaray"
+
+    LICENSE = "GPL-2.0-or-later"
+    LIC_FILES_CHKSUM = "file://LICENSES/GPL-2.0-or-later.txt;md5=3d26203303a722dedc6bf909d95ba815"
+
     inherit cmake_qt5
-    
+
     SRC_URI = "git://github.com/KDAB/GammaRay;branch=master"
-    
-    SRCREV = "139e003174f48b0c883fc6c200ef2efb7467bff1"
-    PV = "2.4.0+git${SRCPV}"
-    
+
+    SRCREV = "1728dff87163c370fa6903a6d739d1a132b4c62f"
+    PV = "2.7.0+git${SRCPV}"
+
     DEPENDS = "qtdeclarative"
-    
+
     S = "${WORKDIR}/git"
-    
+
     EXTRA_OECMAKE += " -DGAMMARAY_BUILD_UI=OFF"
-    
+
+    FILES_${PN}-dev += " \
+        /usr/lib/cmake/* \
+        /usr/mkspecs/modules/* \
+    "
+    FILES_${PN}-dbg += " \
+        /usr/lib/.debug/* \
+        /usr/lib/gammaray/*/*/.debug \
+        /usr/lib/gammaray/*/*/styles/.debug \
+    "
+
+gammaray_git_cmake6.bb (Qt6):
+
+    SUMMARY = "GammaRay Qt introspection probe"
+    HOMEPAGE = "https://www.kdab.com/gammaray"
+
+    LICENSE = "GPL-2.0-or-later"
+    LIC_FILES_CHKSUM = "file://LICENSES/GPL-2.0-or-later.txt;md5=3d26203303a722dedc6bf909d95ba815"
+
+    inherit qt6-cmake
+
+    SRC_URI = "git://github.com/KDAB/GammaRay;branch=master"
+
+    SRCREV = "29dc942640d1666f6f11c13fa77d574ed004a450"
+
+    PV = "master_${SRCPV}"
+
+    DEPENDS = "qtdeclarative qtdeclarative-native"
+
+    S = "${WORKDIR}/git"
+
+    EXTRA_OECMAKE += " -DGAMMARAY_BUILD_UI=OFF -DQT_VERSION_MAJOR=6"
+
+    FILES_${PN} += "/usr/share/zsh/site-functions/_gammaray"
+
     FILES_${PN}-dev += " \
         /usr/lib/cmake/* \
         /usr/mkspecs/modules/* \
@@ -67,8 +101,7 @@ Config.in:
             bool "gammaray"
             depends on BR2_PACKAGE_QT5
             help
-              GammaRay Qt introspection probe.
-
+              GammaRay Qt introspection probe
 gammaray.mk:
 
     GAMMARAY_VERSION = 139e003174f48b0c883fc6c200ef2efb7467bff1
