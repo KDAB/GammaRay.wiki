@@ -4,15 +4,14 @@
 
 ### GammaRay 3.1.0 - TBD
 
- *
-
-### GammaRay 3.0.0 - September 2023
-
-* Support Qt6
 * Support inspection of QSplitter properties.
 * Make probe settings configurable via AndroidManifest.xml.
 * Show more font properties in the font browser, and allow searching for fonts.
 * Show all timezone name variants in the timezone browser.
+
+### GammaRay 3.0.0 - September 2023
+
+* Support Qt6
 * Remove the KDAB commercial license.
 * Remove the 3D Widget Inspector View.
 * Remove the experimental VTK-based Object Visualizer.
