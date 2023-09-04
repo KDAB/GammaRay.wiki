@@ -12,6 +12,14 @@
 ### GammaRay 3.0.0 - September 2023
 
 * Support Qt6
+* Network operations now optionally allow capturing HTTP response body.
+* Objects can now be favorited via context menu. A favorited object appears in a separate item view above the main itemview
+* Add support for modifying QMargins in properties
+* Allow zooming with mouse wheel in Signals view
+* Filtering for an object now automatically expands the tree and selects the object
+* Fix a crash when an object is reparented
+* Improved performance of signals view
+* Improved performance when target application triggers massive object destructions/constructions
 * Remove the KDAB commercial license.
 * Remove the 3D Widget Inspector View.
 * Remove the experimental VTK-based Object Visualizer.
