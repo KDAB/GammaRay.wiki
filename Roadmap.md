@@ -13,6 +13,13 @@
 * Make probe settings configurable via AndroidManifest.xml.
 * Show more font properties in the font browser, and allow searching for fonts.
 * Show all timezone name variants in the timezone browser.
+* Remove the KDAB commercial license.
+* Remove the 3D Widget Inspector View.
+* Remove the experimental VTK-based Object Visualizer.
+* Update 3rdparty/backward-cpp to version 1.6.
+* Update 3rdparty/lz4 to version 1.9.4.
+* Update 3rdparty/StackWalker.
+* Increase CMake requirement to version 3.16.0.
 
 ### GammaRay 2.11.3 - October 2021
  * Increase CMake requirement to version 3.4.0 (reflecting reality).
