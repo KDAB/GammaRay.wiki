@@ -2,7 +2,7 @@
 
 ## Download Pre-Compiled Packages
 
-Since release 3.0.0 pre-compiled packages are no longer provided for Linux from the OpenSUSE Build Service nor from homebrew for MacOS.  Ask your distributor to provide GammaRay packages if they don't do that already.
+Starting with release 3.0.0, pre-compiled packages are no longer provided for Linux from the OpenSUSE Build Service nor from homebrew for MacOS.  Ask your distributor to provide GammaRay packages if they don't do that already.
 
 ## Building From Source
 
