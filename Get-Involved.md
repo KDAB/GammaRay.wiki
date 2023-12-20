@@ -4,7 +4,14 @@ To get started, just contact us by one of the official [contact streams](https:/
 
 ## Copyright Assignment
 
-Contributions will be happily accepted, but substantial contributions will require a signed [Copyright Assignment Agreement](https://github.com/KDAB/GammaRay/blob/master/docs/GammaRay-CopyrightAssignmentForm.pdf?raw=true).  Contact support@kdab.com for more information.
+Contributions will be happily accepted, but all contributions require a signed KDAB Copyright Assignment Agreement.
+
+- Individual contributors (non-employees) are required to electronically agree to the KDAB CLA using the GitHub cla-assistant hook.
+
+- Employees, representing their company, must email a completed and signed
+[KDAB Copyright Assignment Agreement](https://github.com/KDAB/GammaRay/blob/master/docs/GammaRay-CopyrightAssignmentForm.pdf) to info@kdab.com.
+
+This is needed so we can continue to dual-license GammaRay.  Contact support@kdab.com for more information.
 
 ## If you find what looks like a bug
 
