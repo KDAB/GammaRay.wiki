@@ -1,7 +1,8 @@
-# Contact
+Open an issue at https://github.com/KDAB/GammaRay/issues
+
+Contact KDAB directly:
 
 * See our official home page: <https://www.kdab.com/gammaray>
-* Visit us on GitHub: <https://github.com/KDAB/GammaRay>
 * Email info@kdab.com for questions about copyright, licensing or commercial support.
 
 Stay up-to-date with KDAB product announcements:
