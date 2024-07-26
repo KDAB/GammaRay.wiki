@@ -8,6 +8,12 @@
 * Make probe settings configurable via AndroidManifest.xml.
 * Show more font properties in the font browser, and allow searching for fonts.
 * Show all timezone name variants in the timezone browser.
+* Fix inspection of graphics scenes with nested items
+* Support introspection of Qt PySide apps
+* Fix QQuickWidget support for Qt6
+* Qt5 versions less than 5.15 are no longer supported
+* Qt6 versions less that 6.3 are no longer supported
+
 
 ### GammaRay 3.0.0 - September 2023
 
