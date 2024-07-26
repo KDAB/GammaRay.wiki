@@ -2,7 +2,7 @@
 
 ## Release Plan
 
-### GammaRay 3.1.0 - TBD
+### GammaRay 3.1.0 - July 2024
 
 * Support inspection of QSplitter properties.
 * Make probe settings configurable via AndroidManifest.xml.
