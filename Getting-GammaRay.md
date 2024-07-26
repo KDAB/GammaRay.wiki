@@ -9,8 +9,9 @@ Starting with release 3.0.0, pre-compiled packages are no longer provided for Li
 ### Requirements for compiling and using it:
 
 * Qt (obviously)
-   * Supported: 5.5, 5.6, 5.7, 5.8, 5.9, 5.10, 5.11, 5.12, 5.13, 5.14, 5.15, 6.1, 6.2, 6.3, 6.4, 6.5
-   * Older Qt versions (5.2 - 5.4, 4.8) were supported until GammaRay 2.10.
+   * Supported: 5.15, 6.3, 6.4, 6.5, 6.6, 6.7
+   * Older Qt versions (<5.15, 6.0 - 6.2) where supported until GammaRay 3.1.
+   * Even older Qt versions (5.2 - 5.4, 4.8) were supported until GammaRay 2.10.
    * Make sure to have private Qt headers installed. That is automatically the case when using the Qt SDK or a self-compiled Qt, but some Linux distributions ship them in separate packages (e.g. qtX5-private-dev on Ubuntu).
 * CMake >= 3.16.0
 * A C++11 compliant compiler
@@ -34,10 +35,9 @@ Easiest way to get the source is cloning the Git repository:
 
     git clone git://github.com/KDAB/GammaRay.git
 
-A ZIP download is also available:
+Bundled (zip or tar.gz) source downloads are available at <https://github.com/KDAB/GammaRay/releases/tag/3.1.0>
 
-* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/zipball/v2.11.3>
-* Latest Development Snapshot: <https://github.com/KDAB/GammaRay/zipball/master>
+* Latest Stable Snapshot: <https://github.com/KDAB/GammaRay/releases/tag/v3.1.0>
 * Past Releases: <https://github.com/KDAB/GammaRay/tags>
 
 Once you have the source code, follow the build instructions in Install.txt.
