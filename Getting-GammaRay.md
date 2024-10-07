@@ -33,7 +33,7 @@ For using GammaRay on an embedded device, also see [Cross-compiling GammaRay](ht
 
 Easiest way to get the source is cloning the Git repository:
 
-    git clone git://github.com/KDAB/GammaRay.git
+    git clone https://github.com/KDAB/GammaRay.git
 
 Bundled (zip or tar.gz) source downloads are available at <https://github.com/KDAB/GammaRay/releases/tag/3.1.0>
 
